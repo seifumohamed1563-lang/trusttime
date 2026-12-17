@@ -1,44 +1,132 @@
 {
   "items": [
     {
-      "source": "BBC World",
+      "source": "Al Jazeera",
       "category": "News",
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "body": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+      "title": "Landslide in Peru’s Andean region kills at least 13",
+      "body": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss"
     },
     {
-      "source": "BBC World",
+      "source": "Al Jazeera",
       "category": "News",
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "body": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+      "body": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Democrats vow to override Trump’s veto of Epstein files bill",
+      "body": "US Democratic lawmakers condemned President Trump's veto of the Epstein Files Transparency Act vowed to override it.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Former Kosovo prime minister slaps lawmaker in parliament",
+      "body": "Former Kosovo Prime Minister Ramush Haradinaj slapped a ruling party lawmaker during a session in parliament.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/former-kosovo-prime-minister-slaps-lawmaker-in-parliament?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+      "body": "Iran's 'new phase' hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Nortje derails England's solid start to Fleming era",
+      "body": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36c2/live/4969ffd0-fa2a-11f1-89f2-4ff09550d950.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "McIlroy goes close to hole-in-one with putter",
+      "body": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "body": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Bunting wins scrappy affair to reach round two",
+      "body": "Stephen Bunting comes through a scrappy affair against Japan's Motomu Sakai to reach the second round of the PDC World Championship.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/241c/live/1152abb0-fa34-11f1-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Talksport apologises for Nicholas' suicide remark",
+      "body": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7313/live/943147a0-fa19-11f1-a380-ff5aea4ad335.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
       "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
       "body": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "body": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "body": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
       "body": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "body": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "body": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "body": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capabili",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
     },
     {
       "source": "NASA",
@@ -71,94 +159,6 @@
       "body": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The t",
       "image": "",
       "mediaUrl": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "body": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodi",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "McIlroy goes close to hole-in-one with putter",
-      "body": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "body": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "I've always been called slow & now I know why - Joyce",
-      "body": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7953/live/c38b72a0-f889-11f1-9640-53a78e398cb4.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Ferrari want 'confident humility' from new team boss",
-      "body": "Ferrari chief executive officer Benedetto Vigna outlines the qualities he would want the next team principal to have.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25b2/live/cf8ce6c0-fa0e-11f1-9bd3-41cc38a77406.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "body": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfb7/live/acf608b0-f4b1-11f1-adce-d13ac0b54061.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-      "body": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-      "body": "Gaurav Srivastava is accused of impersonating a CIA operative.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-      "body": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-      "body": "The far-right party is being investigated for alleged misappropriation of public funds and forgery.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-      "body": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss"
     },
     {
       "source": "TechCrunch",
