@@ -920,6 +920,41 @@
     } else {
       applyUILanguage(savedUiLang);
     }
-  </script>
+  async function syncFromFeedJson() {
+  const statusEl = document.getElementById("rssBatchStatus");
+  try {
+    const res = await fetch(`./feed.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    const list = Array.isArray(data.items) ? data.items : [];
+    let added = 0;
+
+    for (const entry of list) {
+      const key = `json|${entry.mediaUrl || entry.title}`;
+      if (publishImmediately({
+        category: entry.category || "News",
+        source: entry.source || "Global Feed",
+        lang: entry.lang || "EN",
+        mode: currentMode,
+        title: entry.title || "",
+        body: entry.body || "",
+        image: entry.image || "",
+        mediaUrl: entry.mediaUrl || ""
+      }, key)) {
+        added++;
+      }
+    }
+
+    renderFeed();
+    if (statusEl && list.length > 0) {
+      statusEl.textContent = `feed.json loaded (${list.length} items, +${added} new)`;
+    }
+  } catch {
+    // Skip if feed.json is not present
+  }
+}
+
+syncFromFeedJson();
+</script>
 </body>
 </html>
