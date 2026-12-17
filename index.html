@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrustTime — Verified 6s Global Feed</title>
+  <style>
+    :root {
+      --bg: #050811;
+      --panel: rgba(15, 23, 42, 0.88);
+      --panel-solid: #0f172a;
+      --panel-2: #162238;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: rgba(148, 163, 184, 0.16);
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --live: #fb7185;
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 12% 0%, rgba(56, 189, 248, 0.14), transparent 36%),
+        radial-gradient(circle at 88% 8%, rgba(129, 140, 248, 0.14), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding-bottom: 80px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(5, 8, 17, 0.82);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+
+    .top-bar {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      display: grid;
+      place-items: center;
+      color: #04101c;
+      font-weight: 900;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 18px rgba(56, 189, 248, 0.3);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+      display: block;
+      margin-top: -2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .badge-6s {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 18px auto;
+      padding: 0 14px;
+    }
+
+    /* Quick stats row */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .stat-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 11px 13px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-label {
+      font-size: 0.74rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .stat-val {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-top: 2px;
+      color: var(--text);
+    }
+
+    /* Category tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+
+    .tabs::-webkit-scrollbar { display: none; }
+
+    .tab {
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .tab:hover {
+      color: var(--text);
+      border-color: rgba(56, 189, 248, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .tab.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #04101c;
+      border-color: transparent;
+      box-shadow: 0 6px 18px rgba(56, 189, 248, 0.28);
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(148, 163, 184, 0.32);
+    }
+
+    .card-title {
+      font-size: 0.96rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 580px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .stats-grid { gap: 8px; }
+      .stat-val { font-size: 1rem; }
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+    }
+
+    textarea {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #04101c;
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 10px 16px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    .btn-outline {
+      background: var(--panel-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    .queue-box {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.1), rgba(245, 158, 11, 0.04));
+      border: 1px solid rgba(251, 191, 36, 0.36);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .queue-header {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--warn);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .queue-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: var(--panel-solid);
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      border-radius: 10px;
+      font-size: 0.84rem;
+      margin-bottom: 8px;
+    }
+
+    .queue-item:last-child { margin-bottom: 0; }
+
+    .timer-pill {
+      background: rgba(251, 191, 36, 0.18);
+      color: var(--warn);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .cat-tag {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+
+    .live-pill {
+      background: rgba(251, 113, 133, 0.16);
+      color: var(--live);
+      border: 1px solid rgba(251, 113, 133, 0.4);
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+
+    .post-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      letter-spacing: -0.01em;
+    }
+
+    .post-body {
+      font-size: 0.93rem;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+      white-space: pre-wrap;
+    }
+
+    .post-img {
+      width: 100%;
+      max-height: 350px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      background: #000;
+    }
+
+    .link-box {
+      display: inline-block;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+
+    .link-box:hover { text-decoration: underline; }
+
+    .footer-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.79rem;
+      color: var(--muted);
+    }
+
+    .verified-ok {
+      color: var(--ok);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="brand">
+        <div class="brand-mark">TT</div>
+        <div>
+          <span>TrustTime</span>
+          <span class="brand-sub">Global News • Live • Learning • Tech</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="badge-6s">⏱ 6s Release Lock</span>
+        <button class="btn-outline" id="syncJsonBtn">Sync JSON</button>
+        <button class="btn-outline" id="simulateBtn">+ Pull Feed</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Quick Stats -->
+    <section class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-label">Released Feed</div>
+        <div class="stat-val" id="statReleased">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">6s Queue</div>
+        <div class="stat-val" id="statQueue" style="color:var(--warn);">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Live Items</div>
+        <div class="stat-val" id="statLive" style="color:var(--live);">0</div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <div class="tabs" id="categoryTabs">
+      <button class="tab active" data-cat="All">All</button>
+      <button class="tab" data-cat="World">World News</button>
+      <button class="tab" data-cat="Live Sports">Live Sports</button>
+      <button class="tab" data-cat="Learning">Learning</button>
+      <button class="tab" data-cat="Technology">Technology</button>
+      <button class="tab" data-cat="Community">Community (User)</button>
+    </div>
+
+    <!-- 6s Pending Buffer Queue -->
+    <section class="queue-box" id="pendingSection" style="display:none;">
+      <div class="queue-header">
+        <span>⏳ 6-Second Release Buffer</span>
+        <span style="font-size:0.75rem; opacity:0.85;">Auto-publishing at 0s</span>
+      </div>
+      <div id="pendingList"></div>
+    </section>
+
+    <!-- User Upload / Post Form -->
+    <section class="card">
+      <div class="card-title">
+        <span>📤 Upload / Post (6s Lock Before Live)</span>
+      </div>
+      <form id="uploadForm">
+        <div class="grid-2">
+          <input type="text" id="authorInput" placeholder="Your name or source (e.g. Global Desk)" />
+          <select id="catInput">
+            <option value="Community">Community (User Upload)</option>
+            <option value="World">World News</option>
+            <option value="Live Sports">Live Sports</option>
+            <option value="Learning">Learning</option>
+            <option value="Technology">Technology</option>
+          </select>
+        </div>
+        <input type="text" id="titleInput" placeholder="Headline or video title (optional)" />
+        <textarea id="bodyInput" placeholder="Write news, a live sports note, a learning post, or a tech update..." required></textarea>
+        <div class="grid-2">
+          <input type="url" id="imgInput" placeholder="Image URL (https://...)" />
+          <input type="url" id="mediaLinkInput" placeholder="YouTube / video / stream URL (https://...)" />
+        </div>
+        <button type="submit" class="btn">Send to 6s Queue</button>
+      </form>
+    </section>
+
+    <!-- Published Feed -->
+    <section id="feedList"></section>
+  </main>
+
+  <script>
+    const DELAY_SECONDS = 6;
+    const FEED_JSON_URL = "./feed.json";
+    const STORAGE_PUBLISHED = "trusttime_ui_published_v1";
+    const STORAGE_PENDING = "trusttime_ui_pending_v1";
+    const STORAGE_SEEN_IDS = "trusttime_ui_seen_v1";
+
+    let activeCategory = "All";
+    let poolIndex = 0;
+
+    const globalIncomingPool = [
+      {
+        id: "global-live-1",
+        category: "Live Sports",
+        source: "Global Live Stream",
+        isLive: true,
+        title: "LIVE: Global Sports & Match Broadcast",
+        body: "Live broadcast and match update released after the 6-second lock.",
+        image: "",
+        link: "https://www.youtube.com/embed/jfKfPfyJRdk"
+      },
+      {
+        id: "global-world-1",
+        category: "World",
+        source: "World News Desk",
+        isLive: false,
+        title: "International Diplomacy & Global Markets Update",
+        body: "Key headlines from international summits, trade corridors, and global policy briefings.",
+        image: "",
+        link: ""
+      },
+      {
+        id: "global-learn-1",
+        category: "Learning",
+        source: "Open Video Academy",
+        isLive: false,
+        title: "Video Lesson: Web Systems, JSON & Edge Delivery",
+        body: "Structured learning video covering how feeds, embeds, and static sites work together.",
+        image: "",
+        link: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+      },
+      {
+        id: "global-tech-1",
+        category: "Technology",
+        source: "Global Tech Wire",
+        isLive: false,
+        title: "Cloud Edge Networks & Low-Latency Streaming",
+        body: "How distributed edge nodes deliver fast feeds and video streams worldwide.",
+        image: "",
+        link: ""
+      }
+    ];
+
+    function loadJson(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function saveJson(key, value) {
+      localStorage.setItem(key, JSON.stringify(value));
+    }
+
+    function escapeHtml(str = "") {
+      return String(str)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function updateStats(published = null, pending = null) {
+      const pub = published ?? loadJson(STORAGE_PUBLISHED, []);
+      const pen = pending ?? loadJson(STORAGE_PENDING, []);
+      const liveCount = pub.filter(item => item.isLive).length;
+
+      document.getElementById("statReleased").textContent = pub.length;
+      document.getElementById("statQueue").textContent = pen.length;
+      document.getElementById("statLive").textContent = liveCount;
+    }
+
+    function renderMediaPlayer(url = "") {
+      const clean = url.trim();
+      if (!clean) return "";
+
+      try {
+        const parsed = new URL(clean);
+        const host = parsed.hostname.replace(/^www\./, "");
+
+        let ytId = "";
+        if (host === "youtu.be") {
+          ytId = parsed.pathname.split("/").filter(Boolean)[0] || "";
+        } else if (host.endsWith("youtube.com")) {
+          if (parsed.pathname.startsWith("/embed/")) {
+            ytId = parsed.pathname.split("/embed/")[1]?.split("/")[0] || "";
+          } else if (parsed.pathname.startsWith("/shorts/") || parsed.pathname.startsWith("/live/")) {
+            ytId = parsed.pathname.split("/")[2] || "";
+          } else {
+            ytId = parsed.searchParams.get("v") || "";
+          }
+        }
+
+        if (ytId) {
+          const embedSrc = `https://www.youtube.com/embed/${encodeURIComponent(ytId)}`;
+          return `
+            <iframe
+              class="video-frame"
+              src="${escapeHtml(embedSrc)}"
+              title="Video player"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          `;
+        }
+
+        if (host.endsWith("vimeo.com")) {
+          const vId = parsed.pathname.split("/").filter(Boolean).pop() || "";
+          if (vId && /^\d+$/.test(vId)) {
+            return `
+              <iframe
+                class="video-frame"
+                src="https://player.vimeo.com/video/${encodeURIComponent(vId)}"
+                title="Vimeo player"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            `;
+          }
+        }
+
+        if (/\.(mp4|webm|ogg)(\?.*)?$/i.test(parsed.pathname)) {
+          return `
+            <video class="video-frame" controls preload="metadata">
+              <source src="${escapeHtml(clean)}" />
+            </video>
+          `;
+        }
+
+        return `<a class="link-box" href="${escapeHtml(clean)}" target="_blank" rel="noopener noreferrer">🔗 Open Live / Video / Source Link</a><br/>`;
+      } catch {
+        return "";
+      }
+    }
+
+    function enqueueWith6sDelay(item) {
+      const pending = loadJson(STORAGE_PENDING, []);
+      const releaseAt = Date.now() + DELAY_SECONDS * 1000;
+
+      pending.unshift({
+        id: item.id || crypto.randomUUID(),
+        category: item.category || "Community",
+        source: item.source || "User Upload",
+        isLive: Boolean(item.isLive),
+        title: item.title || "",
+        body: item.body || "",
+        image: item.image || "",
+        link: item.link || "",
+        createdAt: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" }),
+        releaseAt
+      });
+
+      saveJson(STORAGE_PENDING, pending);
+      renderPending(pending);
+      updateStats(null, pending);
+    }
+
+    function processReleaseQueue() {
+      const now = Date.now();
+      const pending = loadJson(STORAGE_PENDING, []);
+      const published = loadJson(STORAGE_PUBLISHED, []);
+
+      const stillWaiting = [];
+      let newlyReleased = false;
+
+      for (const item of pending) {
+        if (now >= item.releaseAt) {
+          published.unshift({
+            ...item,
+            releasedAt: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" })
+          });
+          newlyReleased = true;
+        } else {
+          stillWaiting.push(item);
+        }
+      }
+
+      if (newlyReleased) {
+        saveJson(STORAGE_PUBLISHED, published);
+        saveJson(STORAGE_PENDING, stillWaiting);
+        renderFeed(published);
+      }
+
+      renderPending(stillWaiting);
+      updateStats(published, stillWaiting);
+    }
+
+    function renderPending(listOverride = null) {
+      const pending = listOverride ?? loadJson(STORAGE_PENDING, []);
+      const section = document.getElementById("pendingSection");
+      const listEl = document.getElementById("pendingList");
+
+      if (pending.length === 0) {
+        section.style.display = "none";
+        listEl.innerHTML = "";
+        return;
+      }
+
+      section.style.display = "block";
+      const now = Date.now();
+
+      listEl.innerHTML = pending.map(item => {
+        const left = Math.max(1, Math.ceil((item.releaseAt - now) / 1000));
+        return `
+          <div class="queue-item">
+            <div>
+              <strong>[${escapeHtml(item.category)}]</strong> ${escapeHtml(item.title || item.body.slice(0, 60))}
+              <div style="font-size:0.75rem; color:var(--muted);">Source: ${escapeHtml(item.source)}</div>
+            </div>
+            <span class="timer-pill">${left}s</span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderFeed(publishedOverride = null) {
+      const published = publishedOverride ?? loadJson(STORAGE_PUBLISHED, []);
+      const feedEl = document.getElementById("feedList");
+
+      const filtered = activeCategory === "All"
+        ? published
+        : published.filter(p => p.category === activeCategory);
+
+      if (filtered.length === 0) {
+        feedEl.innerHTML = `
+          <div class="card" style="text-align:center; color:var(--muted);">
+            No released items in "${escapeHtml(activeCategory)}" yet.
+          </div>
+        `;
+        return;
+      }
+
+      feedEl.innerHTML = filtered.map(post => {
+        const imgHtml = post.image
+          ? `<img class="post-img" src="${escapeHtml(post.image)}" alt="Media" onerror="this.style.display='none'" />`
+          : "";
+
+        const mediaHtml = renderMediaPlayer(post.link);
+
+        const liveBadge = post.isLive
+          ? `<span class="live-pill">● LIVE</span>`
+          : "";
+
+        return `
+          <article class="card">
+            <div class="meta-row">
+              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <span class="cat-tag">${escapeHtml(post.category)}</span>
+                ${liveBadge}
+                <span>• ${escapeHtml(post.source)}</span>
+              </div>
+              <span>${escapeHtml(post.releasedAt || post.createdAt)}</span>
+            </div>
+            ${post.title ? `<div class="post-title">${escapeHtml(post.title)}</div>` : ""}
+            <p class="post-body">${escapeHtml(post.body)}</p>
+            ${imgHtml}
+            ${mediaHtml}
+            <div class="footer-actions">
+              <span class="verified-ok">✓ 6s Delay Passed & Released</span>
+              <span>ID: ${escapeHtml(String(post.id).slice(0, 8))}</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    async function syncFromFeedJson() {
+      try {
+        const res = await fetch(`${FEED_JSON_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const items = Array.isArray(data) ? data : (data.items || []);
+        if (!Array.isArray(items) || items.length === 0) return;
+
+        const seenIds = new Set(loadJson(STORAGE_SEEN_IDS, []));
+        let added = false;
+
+        for (const item of items) {
+          const itemKey = String(item.id || `${item.title || ""}|${item.link || ""}|${item.body || ""}`);
+          if (!itemKey || seenIds.has(itemKey)) continue;
+          seenIds.add(itemKey);
+          enqueueWith6sDelay({ ...item, id: item.id || crypto.randomUUID() });
+          added = true;
+        }
+
+        if (added) {
+          saveJson(STORAGE_SEEN_IDS, Array.from(seenIds).slice(-300));
+        }
+      } catch {
+        // Ignore when feed.json is not present
+      }
+    }
+
+    function pullFromGlobalPool() {
+      const base = globalIncomingPool[poolIndex % globalIncomingPool.length];
+      poolIndex++;
+      enqueueWith6sDelay({
+        ...base,
+        id: `${base.id}-${Date.now()}`
+      });
+    }
+
+    document.getElementById("categoryTabs").addEventListener("click", (e) => {
+      const tab = e.target.closest(".tab");
+      if (!tab) return;
+      document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+      tab.classList.add("active");
+      activeCategory = tab.dataset.cat;
+      renderFeed();
+    });
+
+    document.getElementById("uploadForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const author = document.getElementById("authorInput").value.trim() || "User Upload";
+      const category = document.getElementById("catInput").value;
+      const title = document.getElementById("titleInput").value.trim();
+      const body = document.getElementById("bodyInput").value.trim();
+      const image = document.getElementById("imgInput").value.trim();
+      const link = document.getElementById("mediaLinkInput").value.trim();
+
+      if (!body && !link) return;
+
+      enqueueWith6sDelay({
+        category,
+        source: author,
+        isLive: category === "Live Sports",
+        title,
+        body,
+        image,
+        link
+      });
+
+      document.getElementById("titleInput").value = "";
+      document.getElementById("bodyInput").value = "";
+      document.getElementById("imgInput").value = "";
+      document.getElementById("mediaLinkInput").value = "";
+    });
+
+    document.getElementById("simulateBtn").addEventListener("click", pullFromGlobalPool);
+    document.getElementById("syncJsonBtn").addEventListener("click", syncFromFeedJson);
+
+    if (loadJson(STORAGE_PUBLISHED, []).length === 0 && loadJson(STORAGE_PENDING, []).length === 0) {
+      pullFromGlobalPool();
+    }
+
+    renderFeed();
+    processReleaseQueue();
+    syncFromFeedJson();
+
+    setInterval(processReleaseQueue, 1000);
+    setInterval(syncFromFeedJson, 20000);
+    setInterval(pullFromGlobalPool, 30000);
+  </script>
+</body>
+</html>
