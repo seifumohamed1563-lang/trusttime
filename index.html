@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrustTime — Bold White on Black Feed</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #070707;
+      --surface-2: #111111;
+      --white: #ffffff;
+      --line: #262626;
+      --r-lg: 16px;
+      --r-md: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      color: var(--white);
+      font-weight: 700;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Ethiopic", "Noto Sans Arabic", sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding-bottom: 84px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+      padding: 12px 16px;
+    }
+
+    .top-bar {
+      max-width: 880px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-badge {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 2px solid var(--white);
+      color: var(--white);
+      font-weight: 900;
+      font-size: 0.98rem;
+      display: grid;
+      place-items: center;
+    }
+
+    .brand-name {
+      font-size: 1.24rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-tag {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-select {
+      width: auto;
+      margin-bottom: 0;
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      border-radius: 10px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 16px auto;
+      padding: 0 14px;
+    }
+
+    /* Top navigation tabs */
+    .top-tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+
+    .top-tabs::-webkit-scrollbar { display: none; }
+
+    .tab {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 900;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .tab:hover {
+      border-color: var(--white);
+    }
+
+    .tab.active {
+      background: var(--white);
+      color: var(--bg);
+      border-color: var(--white);
+    }
+
+    .tab.active * {
+      color: var(--bg);
+    }
+
+    /* TikTok-style auto video stage after seconds */
+    .tiktok-stage {
+      background: var(--surface);
+      border: 1px solid var(--white);
+      border-radius: var(--r-lg);
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+
+    .tiktok-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+      font-size: 0.86rem;
+      font-weight: 900;
+    }
+
+    .tiktok-frame-wrap {
+      max-width: 420px;
+      margin: 0 auto;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .tiktok-video {
+      width: 100%;
+      aspect-ratio: 9 / 14;
+      max-height: 520px;
+      object-fit: cover;
+      display: block;
+      background: var(--bg);
+    }
+
+    .tiktok-caption {
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    .search-wrap {
+      position: relative;
+      margin-bottom: 12px;
+    }
+
+    .search-input {
+      width: 100%;
+      margin-bottom: 0;
+      padding: 11px 54px 11px 14px;
+      border-radius: var(--r-md);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 0.92rem;
+      font-weight: 800;
+    }
+
+    .clear-search {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 3px 8px;
+      font-size: 0.76rem;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .card-head {
+      font-size: 0.98rem;
+      font-weight: 900;
+      margin-bottom: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 580px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    input, select, textarea {
+      width: 100%;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: var(--r-md);
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      outline: none;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: var(--white);
+      opacity: 0.65;
+      font-weight: 700;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--white);
+    }
+
+    textarea {
+      min-height: 78px;
+      resize: vertical;
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--bg);
+      border: 1px solid var(--white);
+      border-radius: var(--r-md);
+      padding: 10px 16px;
+      font-weight: 900;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .btn-ghost {
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 0.8rem;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--white);
+    }
+
+    .btn-play {
+      background: var(--surface-2);
+      border: 1px solid var(--white);
+      border-radius: 9px;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      font-weight: 900;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .btn-play:hover {
+      background: var(--white);
+      color: var(--bg);
+    }
+
+    .btn-play:hover * {
+      color: var(--bg);
+    }
+
+    .meta-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 900;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+    }
+
+    .item-title {
+      font-size: 1.08rem;
+      font-weight: 900;
+      margin-bottom: 6px;
+    }
+
+    .item-body {
+      font-size: 0.94rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      white-space: pre-wrap;
+    }
+
+    .item-img {
+      width: 100%;
+      max-height: 340px;
+      object-fit: cover;
+      border-radius: var(--r-md);
+      margin-bottom: 10px;
+      border: 1px solid var(--line);
+    }
+
+    .video-player {
+      width: 100%;
+      max-height: 360px;
+      border-radius: var(--r-md);
+      margin-bottom: 10px;
+      background: var(--bg);
+      border: 1px solid var(--white);
+    }
+
+    .player-stage {
+      display: none;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: var(--r-md);
+      background: var(--surface-2);
+      border: 1px solid var(--white);
+    }
+
+    .player-stage.open {
+      display: block;
+    }
+
+    .item-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="brand">
+        <div class="logo-badge">TT</div>
+        <div>
+          <span class="brand-name">TrustTime</span>
+          <span class="brand-tag" id="uiTagline">News • Learning • Technology • Plays • Community • WhatsNew</span>
+        </div>
+      </div>
+      <div class="header-controls">
+        <select class="lang-select" id="uiLangSelect" aria-label="Interface Language">
+          <option value="en">English</option>
+          <option value="om">Afaan Oromoo</option>
+          <option value="am">አማርኛ</option>
+          <option value="ar">العربية</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+          <option value="zh">中文</option>
+          <option value="ja">日本語</option>
+          <option value="hi">हिन्दी</option>
+          <option value="sw">Kiswahili</option>
+          <option value="de">Deutsch</option>
+          <option value="pt">Português</option>
+        </select>
+        <button class="btn-ghost" id="pullInstantBtn">Pull New</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top Tabs: News, Learning, Technology, Plays, Community, WhatsNew, Whats New -->
+    <nav class="top-tabs" id="topTabs">
+      <button class="tab active" data-cat="All">All</button>
+      <button class="tab" data-cat="News">News</button>
+      <button class="tab" data-cat="Learning">Learning</button>
+      <button class="tab" data-cat="Technology">Technology</button>
+      <button class="tab" data-cat="Plays">Plays</button>
+      <button class="tab" data-cat="Community">Community</button>
+      <button class="tab" data-cat="WhatsNew">WhatsNew</button>
+      <button class="tab" data-cat="Whats New">Whats New</button>
+    </nav>
+
+    <!-- TikTok-style Auto Video Stage after seconds -->
+    <section class="tiktok-stage" id="tiktokStage">
+      <div class="tiktok-head">
+        <span id="tiktokCountdownLabel">TikTok Video Auto-Feed: Next clip in 3s</span>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          <button type="button" class="btn-ghost" id="toggleMuteBtn">Unmute</button>
+          <button type="button" class="btn-ghost" id="nextTikTokBtn">Next Video</button>
+        </div>
+      </div>
+      <div class="tiktok-frame-wrap">
+        <video
+          id="tiktokVideoEl"
+          class="tiktok-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+        ></video>
+        <div class="tiktok-caption" id="tiktokCaptionEl">Loading vertical video feed...</div>
+      </div>
+    </section>
+
+    <!-- Search Everything -->
+    <div class="search-wrap">
+      <input
+        type="search"
+        class="search-input"
+        id="searchInput"
+        placeholder="Search everything: title, text, source, category, language..."
+      />
+      <button type="button" class="clear-search" id="clearSearchBtn">Clear</button>
+    </div>
+
+    <!-- Instant Post / Attach Form (Any World Language) -->
+    <section class="card">
+      <div class="card-head">
+        <span id="uiFormTitle">Post & Attach Link (Instant — Any Language)</span>
+      </div>
+      <form id="postForm">
+        <div class="grid-2">
+          <input type="text" id="sourceInput" placeholder="Name or source (e.g. Global Desk)" />
+          <div class="grid-2" style="margin-bottom:0;">
+            <select id="categorySelect">
+              <option value="News">News</option>
+              <option value="Learning">Learning</option>
+              <option value="Technology">Technology</option>
+              <option value="Plays">Plays</option>
+              <option value="Community">Community</option>
+              <option value="WhatsNew">WhatsNew</option>
+              <option value="Whats New">Whats New</option>
+            </select>
+            <input type="text" id="postLangInput" placeholder="Language (e.g. OM, EN, AR, AM, ES)" />
+          </div>
+        </div>
+        <input type="text" id="headlineInput" placeholder="Headline or title (any language)" />
+        <textarea id="detailsInput" placeholder="Write in any world language: news, learning note, tech post, play, or update..." required></textarea>
+        <div class="grid-2">
+          <input type="url" id="photoUrlInput" placeholder="Photo URL (https://...)" />
+          <input type="url" id="mediaUrlInput" placeholder="Attach video / stream link (https://...)" />
+        </div>
+        <button type="submit" class="btn-white" id="submitInstantBtn">Publish Immediately</button>
+      </form>
+    </section>
+
+    <!-- Feed Output -->
+    <section id="feedContainer"></section>
+  </main>
+
+  <script>
+    const KEY_PUBLISHED = "trusttime_bw_tiktok_v1";
+    const KEY_UI_LANG = "trusttime_bw_lang_v1";
+    const TIKTOK_STEP_SECONDS = 3;
+
+    let currentTab = "All";
+    let searchQuery = "";
+    let poolCursor = 0;
+    let whatsNewCursor = 0;
+    let tiktokCursor = 0;
+    let tiktokTimerSec = TIKTOK_STEP_SECONDS;
+
+    const tiktokClips = [
+      {
+        title: "Short Clip #1 — Quick News & Highlights",
+        source: "TrustTime Clips",
+        src: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      },
+      {
+        title: "Short Clip #2 — Action & Plays",
+        source: "Plays Feed",
+        src: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        title: "Short Clip #3 — Tech & Learning Bite",
+        source: "Learning & Tech",
+        src: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+      }
+    ];
+
+    const autoFreshPool = [
+      {
+        category: "News",
+        source: "Global Wire",
+        lang: "EN",
+        title: "Breaking Global Briefing",
+        body: "Fresh news item fetched automatically.",
+        image: "",
+        mediaUrl: ""
+      },
+      {
+        category: "Learning",
+        source: "Study Desk",
+        lang: "OM",
+        title: "Barumsa Gabaabaa: Caasaa Weebii",
+        body: "Yaada barumsaa haaraa ofumaan fidame.",
+        image: "",
+        mediaUrl: ""
+      },
+      {
+        category: "Technology",
+        source: "Tech Radar",
+        lang: "EN",
+        title: "Fast Edge Delivery & UI Systems",
+        body: "New technology update loaded automatically.",
+        image: "",
+        mediaUrl: ""
+      },
+      {
+        category: "Plays",
+        source: "Plays Hub",
+        lang: "EN",
+        title: "Match & Play Highlight",
+        body: "New play update loaded automatically.",
+        image: "",
+        mediaUrl: ""
+      },
+      {
+        category: "Community",
+        source: "Community Desk",
+        lang: "OM",
+        title: "Yaada Hawaasaa Haaraa",
+        body: "Maxxansa hawaasaa haaraa battalumatti fidame.",
+        image: "",
+        mediaUrl: ""
+      }
+    ];
+
+    const UI_STRINGS = {
+      en: {
+        tagline: "News • Learning • Technology • Plays • Community • WhatsNew",
+        pull: "Pull New",
+        searchPh: "Search everything: title, text, source, category, language...",
+        clear: "Clear",
+        formTitle: "Post & Attach Link (Instant — Any Language)",
+        sourcePh: "Name or source (e.g. Global Desk)",
+        langPh: "Language (e.g. OM, EN, AR, AM, ES)",
+        titlePh: "Headline or title (any language)",
+        bodyPh: "Write in any world language: news, learning note, tech post, play, or update...",
+        photoPh: "Photo URL (https://...)",
+        mediaPh: "Attach video / stream link (https://...)",
+        publish: "Publish Immediately",
+        play: "Play",
+        openLink: "Open Attached Stream / Link",
+        instantLabel: "Instant",
+        empty: "No matching items found."
+      },
+      om: {
+        tagline: "News • Learning • Technology • Plays • Community • WhatsNew",
+        pull: "Haaraa Fidi",
+        searchPh: "Waa hunda barbaadi: mata-duree, barreeffama, madda, afaan...",
+        clear: "Haqi",
+        formTitle: "Maxxansi & Linkii Hidhi (Battalumatti — Afaan Kamuu)",
+        sourcePh: "Maqaa ykn madda (fkn. Global Desk)",
+        langPh: "Afaan (fkn. OM, EN, AR, AM)",
+        titlePh: "Mata-duree (afaan kamuu)",
+        bodyPh: "Afaan addunyaa kamittuu barreessi: news, learning, technology, plays...",
+        photoPh: "Linkii suuraa (https://...)",
+        mediaPh: "Linkii viidiyoo / stream hidhi (https://...)",
+        publish: "Battalumatti Maxxansi",
+        play: "Play",
+        openLink: "Linkii Stream / Media Banuu",
+        instantLabel: "Battalumatti",
+        empty: "Waan walsimu hin argamne."
+      }
+    };
+
+    function readStore(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function writeStore(key, val) {
+      localStorage.setItem(key, JSON.stringify(val));
+    }
+
+    function esc(str = "") {
+      return String(str)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function isSafeHttpUrl(url = "") {
+      try {
+        const u = new URL(url.trim());
+        return u.protocol === "https:" || u.protocol === "http:";
+      } catch {
+        return false;
+      }
+    }
+
+    function isDirectVideoFile(url = "") {
+      try {
+        const u = new URL(url.trim());
+        return /\.(mp4|webm|ogg|mov)(\?.*)?$/i.test(u.pathname);
+      } catch {
+        return false;
+      }
+    }
+
+    function applyUILanguage(langCode) {
+      const t = UI_STRINGS[langCode] || UI_STRINGS.en;
+      const rtlLangs = ["ar", "he", "fa", "ur"];
+      document.documentElement.lang = langCode;
+      document.documentElement.dir = rtlLangs.includes(langCode) ? "rtl" : "ltr";
+
+      document.getElementById("uiTagline").textContent = t.tagline;
+      document.getElementById("pullInstantBtn").textContent = t.pull;
+      document.getElementById("searchInput").placeholder = t.searchPh;
+      document.getElementById("clearSearchBtn").textContent = t.clear;
+      document.getElementById("uiFormTitle").textContent = t.formTitle;
+      document.getElementById("sourceInput").placeholder = t.sourcePh;
+      document.getElementById("postLangInput").placeholder = t.langPh;
+      document.getElementById("headlineInput").placeholder = t.titlePh;
+      document.getElementById("detailsInput").placeholder = t.bodyPh;
+      document.getElementById("photoUrlInput").placeholder = t.photoPh;
+      document.getElementById("mediaUrlInput").placeholder = t.mediaPh;
+      document.getElementById("submitInstantBtn").textContent = t.publish;
+
+      renderFeed();
+    }
+
+    function publishImmediately(payload) {
+      const items = readStore(KEY_PUBLISHED, []);
+      items.unshift({
+        id: crypto.randomUUID(),
+        category: payload.category || "Community",
+        source: payload.source || "User",
+        lang: (payload.lang || "ALL").toUpperCase(),
+        title: payload.title || "",
+        body: payload.body || "",
+        image: payload.image || "",
+        mediaUrl: payload.mediaUrl || "",
+        createdAt: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" })
+      });
+      writeStore(KEY_PUBLISHED, items);
+      renderFeed();
+    }
+
+    function fetchFreshItem(targetCategory = null) {
+      const base = autoFreshPool[poolCursor % autoFreshPool.length];
+      poolCursor++;
+      publishImmediately({
+        ...base,
+        category: targetCategory && !["All", "WhatsNew", "Whats New"].includes(targetCategory)
+          ? targetCategory
+          : base.category
+      });
+    }
+
+    function loadTikTokClip(index) {
+      const clip = tiktokClips[index % tiktokClips.length];
+      const videoEl = document.getElementById("tiktokVideoEl");
+      const captionEl = document.getElementById("tiktokCaptionEl");
+      if (!videoEl || !captionEl || !clip) return;
+      videoEl.src = clip.src;
+      videoEl.play().catch(() => {});
+      captionEl.textContent = `${clip.title} — ${clip.source}`;
+    }
+
+    function stepTikTokSeconds() {
+      tiktokTimerSec -= 1;
+      const labelEl = document.getElementById("tiktokCountdownLabel");
+      if (tiktokTimerSec <= 0) {
+        tiktokCursor = (tiktokCursor + 1) % tiktokClips.length;
+        loadTikTokClip(tiktokCursor);
+        tiktokTimerSec = TIKTOK_STEP_SECONDS;
+      }
+      if (labelEl) {
+        labelEl.textContent = `TikTok Video Auto-Feed: Next clip in ${tiktokTimerSec}s`;
+      }
+    }
+
+    function renderFeed() {
+      const items = readStore(KEY_PUBLISHED, []);
+      const uiLang = localStorage.getItem(KEY_UI_LANG) || "en";
+      const t = UI_STRINGS[uiLang] || UI_STRINGS.en;
+
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = items.filter(post => {
+        const matchesTab =
+          currentTab === "All" ||
+          currentTab === "WhatsNew" ||
+          currentTab === "Whats New" ||
+          post.category === currentTab;
+
+        if (!matchesTab) return false;
+        if (!q) return true;
+
+        const haystack = [
+          post.title,
+          post.body,
+          post.source,
+          post.category,
+          post.lang
+        ].join(" ").toLowerCase();
+
+        return haystack.includes(q);
+      });
+
+      const container = document.getElementById("feedContainer");
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="card" style="text-align:center;">
+            ${esc(t.empty)}
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(post => {
+        const imgBlock = post.image && isSafeHttpUrl(post.image)
+          ? `<img class="item-img" src="${esc(post.image)}" alt="Photo" onerror="this.style.display='none'" />`
+          : "";
+
+        const hasMedia = post.mediaUrl && isSafeHttpUrl(post.mediaUrl);
+        const playBtnHtml = `<button type="button" class="btn-play play-toggle-btn" data-url="${hasMedia ? esc(post.mediaUrl) : ""}">${esc(t.play)}</button>`;
+
+        return `
+          <article class="card" dir="auto" data-id="${esc(post.id)}">
+            <div class="meta-line">
+              <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <span class="pill">${esc(post.category)}</span>
+                <span class="pill">${esc(post.lang || "ALL")}</span>
+                <span>• ${esc(post.source)}</span>
+              </div>
+              <span>${esc(post.createdAt)}</span>
+            </div>
+            ${post.title ? `<div class="item-title">${esc(post.title)}</div>` : ""}
+            <p class="item-body">${esc(post.body)}</p>
+            ${imgBlock}
+            <div class="player-stage"></div>
+            <div class="item-foot">
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                ${playBtnHtml}
+                <span>${esc(t.instantLabel)}</span>
+              </div>
+              <span>#${esc(String(post.id).slice(0, 6))}</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {
+      const btn = e.target.closest(".play-toggle-btn");
+      if (!btn) return;
+      const card = btn.closest(".card");
+      if (!card) return;
+      const stage = card.querySelector(".player-stage");
+      if (!stage) return;
+
+      const uiLang = localStorage.getItem(KEY_UI_LANG) || "en";
+      const t = UI_STRINGS[uiLang] || UI_STRINGS.en;
+      const url = btn.dataset.url || "";
+
+      if (stage.classList.contains("open")) {
+        stage.classList.remove("open");
+        stage.innerHTML = "";
+        return;
+      }
+
+      if (!url) {
+        const bodyEl = card.querySelector(".item-body");
+        stage.innerHTML = `<p class="item-body" style="margin-bottom:0;">${esc(bodyEl ? bodyEl.textContent : "")}</p>`;
+        stage.classList.add("open");
+        return;
+      }
+
+      if (isDirectVideoFile(url)) {
+        stage.innerHTML = `
+          <video class="video-player" controls autoplay playsinline preload="metadata">
+            <source src="${esc(url)}" />
+          </video>
+        `;
+      } else {
+        stage.innerHTML = `
+          <a class="btn-play" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(t.openLink)}</a>
+        `;
+      }
+      stage.classList.add("open");
+    });
+
+    document.getElementById("topTabs").addEventListener("click", (e) => {
+      const tab = e.target.closest(".tab");
+      if (!tab) return;
+      const cat = tab.dataset.cat;
+      currentTab = cat;
+
+      document.querySelectorAll(".tab").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+
+      // Tapping WhatsNew or Whats New automatically fetches fresh content
+      if (cat === "WhatsNew" || cat === "Whats New") {
+        whatsNewCursor++;
+        fetchFreshItem(cat);
+        tiktokCursor = whatsNewCursor % tiktokClips.length;
+        loadTikTokClip(tiktokCursor);
+        tiktokTimerSec = TIKTOK_STEP_SECONDS;
+      }
+
+      renderFeed();
+    });
+
+    document.getElementById("pullInstantBtn").addEventListener("click", () => {
+      fetchFreshItem(currentTab);
+    });
+
+    document.getElementById("toggleMuteBtn").addEventListener("click", (e) => {
+      const videoEl = document.getElementById("tiktokVideoEl");
+      if (!videoEl) return;
+      videoEl.muted = !videoEl.muted;
+      e.target.textContent = videoEl.muted ? "Unmute" : "Mute";
+    });
+
+    document.getElementById("nextTikTokBtn").addEventListener("click", () => {
+      tiktokCursor = (tiktokCursor + 1) % tiktokClips.length;
+      loadTikTokClip(tiktokCursor);
+      tiktokTimerSec = TIKTOK_STEP_SECONDS;
+    });
+
+    document.getElementById("uiLangSelect").addEventListener("change", (e) => {
+      const code = e.target.value;
+      localStorage.setItem(KEY_UI_LANG, code);
+      applyUILanguage(code);
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderFeed();
+    });
+
+    document.getElementById("clearSearchBtn").addEventListener("click", () => {
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      renderFeed();
+    });
+
+    document.getElementById("postForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const source = document.getElementById("sourceInput").value.trim() || "User";
+      const category = document.getElementById("categorySelect").value;
+      const lang = document.getElementById("postLangInput").value.trim() || "ALL";
+      const title = document.getElementById("headlineInput").value.trim();
+      const body = document.getElementById("detailsInput").value.trim();
+      const image = document.getElementById("photoUrlInput").value.trim();
+      const mediaUrl = document.getElementById("mediaUrlInput").value.trim();
+
+      if (!body && !mediaUrl) return;
+
+      publishImmediately({ source, category, lang, title, body, image, mediaUrl });
+
+      document.getElementById("headlineInput").value = "";
+      document.getElementById("detailsInput").value = "";
+      document.getElementById("photoUrlInput").value = "";
+      document.getElementById("mediaUrlInput").value = "";
+    });
+
+    const savedUiLang = localStorage.getItem(KEY_UI_LANG) || "en";
+    document.getElementById("uiLangSelect").value = savedUiLang;
+
+    if (readStore(KEY_PUBLISHED, []).length === 0) {
+      autoFreshPool.forEach(item => publishImmediately(item));
+    } else {
+      applyUILanguage(savedUiLang);
+    }
+
+    loadTikTokClip(0);
+    setInterval(stepTikTokSeconds, 1000);
+  </script>
+</body>
+</html>
