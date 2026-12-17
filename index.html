@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>TrustTime</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --white: #ffffff;
+      --surface: #0a0a0a;
+      --surface-2: #161616;
+      --line: #262626;
+      --pink: #fe2c55;
+      --dock-h: 58px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      color: var(--white);
+      font-weight: 700;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Ethiopic", "Noto Sans Arabic", sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      background: var(--bg);
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    /* Top Bar */
+    .tt-top-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 40;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0));
+    }
+
+    .tt-top-spacer {
+      width: 28px;
+    }
+
+    .tt-for-you {
+      background: transparent;
+      border: none;
+      font-size: 1.02rem;
+      font-weight: 900;
+      cursor: pointer;
+      padding: 4px 6px;
+      position: relative;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+    }
+
+    .tt-for-you::after {
+      content: "";
+      position: absolute;
+      left: 22%;
+      right: 22%;
+      bottom: -3px;
+      height: 2.5px;
+      border-radius: 99px;
+      background: var(--white);
+    }
+
+    .tt-search-btn {
+      background: transparent;
+      border: none;
+      font-size: 1rem;
+      font-weight: 900;
+      cursor: pointer;
+      padding: 4px 6px;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+    }
+
+    /* Vertical Full-Screen Swipe Feed */
+    .tt-feed {
+      height: calc(100vh - var(--dock-h));
+      width: 100%;
+      overflow-y: scroll;
+      scroll-snap-type: y mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+    }
+
+    .tt-feed::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tt-slide {
+      position: relative;
+      height: calc(100vh - var(--dock-h));
+      width: 100%;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      background: #000000;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .tt-slide-video,
+    .tt-slide-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+      background: #000;
+    }
+
+    .tt-slide-gradient {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.42) 0%,
+        rgba(0, 0, 0, 0.05) 45%,
+        rgba(0, 0, 0, 0.9) 100%
+      );
+      pointer-events: none;
+    }
+
+    /* Center Play/Pause indicator */
+    .tt-play-badge {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.9);
+      z-index: 6;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      display: grid;
+      place-items: center;
+      font-size: 1.8rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .tt-play-badge.show {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    /* Mute Button */
+    .tt-mute-btn {
+      position: absolute;
+      top: 60px;
+      right: 14px;
+      z-index: 12;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      display: grid;
+      place-items: center;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
+    /* Bottom Left Caption */
+    .tt-caption {
+      position: relative;
+      z-index: 9;
+      left: 14px;
+      width: calc(100% - 88px);
+      bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .tt-author {
+      font-size: 1rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+    }
+
+    .tt-verified {
+      display: inline-grid;
+      place-items: center;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: #20d5ec;
+      color: #000;
+      font-size: 0.65rem;
+      font-weight: 900;
+    }
+
+    .tt-caption-title {
+      font-size: 1.06rem;
+      line-height: 1.32;
+      font-weight: 900;
+      text-shadow: 0 1px 5px rgba(0, 0, 0, 0.95);
+    }
+
+    .tt-caption-text {
+      font-size: 0.92rem;
+      line-height: 1.42;
+      font-weight: 700;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+    }
+
+    /* Right Action Rail */
+    .tt-rail {
+      position: absolute;
+      right: 10px;
+      bottom: 20px;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .tt-avatar-wrap {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--white);
+      background: #1a1a1a;
+      display: grid;
+      place-items: center;
+      font-size: 0.92rem;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+
+    .tt-avatar-plus {
+      position: absolute;
+      bottom: -8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--pink);
+      color: var(--white);
+      font-size: 0.85rem;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      border: none;
+      cursor: pointer;
+    }
+
+    .tt-action-btn {
+      background: transparent;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      cursor: pointer;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+    }
+
+    .tt-action-icon {
+      font-size: 1.55rem;
+      line-height: 1;
+    }
+
+    .tt-action-count {
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+
+    .tt-action-btn.liked .tt-action-icon {
+      color: var(--pink);
+    }
+
+    /* Bottom Dock */
+    .tt-dock {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 40;
+      height: var(--dock-h);
+      background: #000000;
+      border-top: 1px solid #1f1f1f;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      align-items: center;
+      padding: 0 6px;
+    }
+
+    .tt-dock-btn {
+      background: transparent;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      opacity: 0.75;
+      cursor: pointer;
+    }
+
+    .tt-dock-btn.active {
+      opacity: 1;
+      font-weight: 900;
+    }
+
+    .tt-dock-btn .icon {
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    .tt-plus-pill {
+      width: 42px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--white);
+      color: var(--bg);
+      font-size: 1.3rem;
+      font-weight: 900;
+      display: grid;
+      place-items: center;
+      box-shadow: -3px 0 0 #20d5ec, 3px 0 0 var(--pink);
+    }
+
+    /* Modals */
+    .tt-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(0, 0, 0, 0.85);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .tt-modal.open {
+      display: flex;
+    }
+
+    .tt-sheet {
+      width: 100%;
+      max-width: 540px;
+      max-height: 86vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-top: 1px solid var(--line);
+      border-radius: 18px 18px 0 0;
+      padding: 16px;
+    }
+
+    .tt-sheet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 1rem;
+      font-weight: 900;
+    }
+
+    .tt-close {
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.8rem;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    input, textarea {
+      width: 100%;
+      background: var(--surface-2);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      outline: none;
+    }
+
+    textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+
+    .tt-submit {
+      width: 100%;
+      background: var(--white);
+      color: var(--bg);
+      border: none;
+      border-radius: 10px;
+      padding: 11px;
+      font-size: 0.92rem;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .tt-status {
+      font-size: 0.74rem;
+      opacity: 0.75;
+      margin-top: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="tt-top-bar">
+    <span class="tt-top-spacer"></span>
+    <button type="button" class="tt-for-you" id="forYouBtn">For You</button>
+    <button type="button" class="tt-search-btn" id="openSearchBtn" aria-label="Search">🔍</button>
+  </header>
+
+  <!-- Vertical Full-Screen Swipe Feed -->
+  <main class="tt-feed" id="feedContainer"></main>
+
+  <!-- Bottom Dock -->
+  <nav class="tt-dock">
+    <button type="button" class="tt-dock-btn active" id="dockHome">
+      <span class="icon">⌂</span>
+      <span>Home</span>
+    </button>
+    <button type="button" class="tt-dock-btn" id="dockExplore">
+      <span class="icon">⊞</span>
+      <span>Explore</span>
+    </button>
+    <button type="button" class="tt-dock-btn" id="dockPlus" aria-label="Create Post">
+      <span class="tt-plus-pill">+</span>
+    </button>
+    <button type="button" class="tt-dock-btn" id="dockInbox">
+      <span class="icon">✉</span>
+      <span>Inbox</span>
+    </button>
+    <button type="button" class="tt-dock-btn" id="dockMe">
+      <span class="icon">☺</span>
+      <span>Me</span>
+    </button>
+  </nav>
+
+  <!-- Create Post Modal -->
+  <div class="tt-modal" id="createModal">
+    <div class="tt-sheet">
+      <div class="tt-sheet-head">
+        <span>Publish</span>
+        <button type="button" class="tt-close" data-close="createModal">Close</button>
+      </div>
+      <form id="postForm">
+        <input type="text" id="sourceInput" placeholder="Name / Source" />
+        <input type="text" id="headlineInput" placeholder="Title" />
+        <textarea id="detailsInput" placeholder="Write message..." required></textarea>
+        <input type="url" id="videoUrlInput" placeholder="Video URL (.mp4 / .webm)" />
+        <input type="url" id="photoUrlInput" placeholder="Photo URL (https://...)" />
+        <button type="submit" class="tt-submit">Publish</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="tt-modal" id="searchModal">
+    <div class="tt-sheet">
+      <div class="tt-sheet-head">
+        <span>Search</span>
+        <button type="button" class="tt-close" data-close="searchModal">Close</button>
+      </div>
+      <input type="search" id="searchInput" placeholder="Search..." />
+      <button type="button" class="tt-submit" id="applySearchBtn">Search</button>
+      <div class="tt-status" id="rssStatusLabel">Syncing feed...</div>
+    </div>
+  </div>
+
+  <script>
+    const KEY_ITEMS = "trusttime_video_clean_v1";
+    const KEY_LIKES = "trusttime_video_clean_likes_v1";
+
+    let searchQuery = "";
+    let globalMuted = true;
+    let videoObserver = null;
+
+    const DEFAULT_ITEMS = [
+      {
+        id: "seed-1",
+        source: "Global Wire",
+        title: "Breaking Briefing",
+        body: "Swipe up and down to watch videos and read updates.",
+        image: "",
+        mediaUrl: ""
+      }
+    ];
+
+    function readStore(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function writeStore(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch {}
+    }
+
+    function esc(s = "") {
+      return String(s)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function isSafeUrl(url = "") {
+      try {
+        const u = new URL(url.trim());
+        return u.protocol === "https:" || u.protocol === "http:";
+      } catch {
+        return false;
+      }
+    }
+
+    function isDirectVideo(url = "") {
+      return /\.(mp4|webm|ogg)(\?.*)?$/i.test(url.trim());
+    }
+
+    function getItems() {
+      const saved = readStore(KEY_ITEMS, null);
+      if (Array.isArray(saved) && saved.length > 0) return saved;
+      writeStore(KEY_ITEMS, DEFAULT_ITEMS);
+      return DEFAULT_ITEMS;
+    }
+
+    function addItem(payload, dedupeKey = "") {
+      const items = getItems();
+      if (dedupeKey && items.some(x => x.dedupeKey === dedupeKey)) return false;
+
+      items.unshift({
+        id: crypto.randomUUID(),
+        dedupeKey,
+        source: payload.source || "TrustTime",
+        title: payload.title || "",
+        body: payload.body || "",
+        image: payload.image || "",
+        mediaUrl: payload.mediaUrl || "",
+        likes: Math.floor(Math.random() * 900) + 120,
+        comments: Math.floor(Math.random() * 120) + 12
+      });
+
+      writeStore(KEY_ITEMS, items.slice(0, 150));
+      return true;
+    }
+
+    function setupVideoAutoplay() {
+      if (videoObserver) videoObserver.disconnect();
+
+      const videos = document.querySelectorAll(".tt-slide-video");
+      if (!videos.length) return;
+
+      videoObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          const v = entry.target;
+          if (entry.isIntersecting) {
+            v.muted = globalMuted;
+            v.play().catch(() => {});
+          } else {
+            v.pause();
+          }
+        });
+      }, { threshold: 0.6 });
+
+      videos.forEach(v => videoObserver.observe(v));
+    }
+
+    function renderFeed() {
+      const all = getItems();
+      const likesMap = readStore(KEY_LIKES, {});
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = all.filter(item => {
+        if (!q) return true;
+        return `${item.title} ${item.body} ${item.source}`
+          .toLowerCase()
+          .includes(q);
+      });
+
+      const container = document.getElementById("feedContainer");
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <section class="tt-slide">
+            <div class="tt-caption">
+              <div class="tt-caption-title">No items found</div>
+              <div class="tt-caption-text">Tap + to publish.</div>
+            </div>
+          </section>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(item => {
+        const liked = !!likesMap[item.id];
+        const likeCount = (item.likes || 120) + (liked ? 1 : 0);
+        const initial = (item.source || "T").slice(0, 1).toUpperCase();
+        const hasVideo = item.mediaUrl && isSafeUrl(item.mediaUrl) && isDirectVideo(item.mediaUrl);
+
+        let mediaHtml = "";
+        if (hasVideo) {
+          mediaHtml = `
+            <video
+              class="tt-slide-video"
+              src="${esc(item.mediaUrl)}"
+              ${item.image && isSafeUrl(item.image) ? `poster="${esc(item.image)}"` : ""}
+              playsinline
+              loop
+              ${globalMuted ? "muted" : ""}
+              preload="metadata"
+            ></video>
+            <div class="tt-play-badge">▶</div>
+            <button type="button" class="tt-mute-btn" aria-label="Mute/Unmute">${globalMuted ? "🔇" : "🔊"}</button>
+          `;
+        } else if (item.image && isSafeUrl(item.image)) {
+          mediaHtml = `<img class="tt-slide-img" src="${esc(item.image)}" alt="" onerror="this.style.display='none'" />`;
+        }
+
+        return `
+          <section class="tt-slide" data-id="${esc(item.id)}">
+            ${mediaHtml}
+            <div class="tt-slide-gradient"></div>
+
+            <div class="tt-caption" dir="auto">
+              <div class="tt-author">
+                <span>@${esc(item.source)}</span>
+                <span class="tt-verified">✓</span>
+              </div>
+              ${item.title ? `<div class="tt-caption-title">${esc(item.title)}</div>` : ""}
+              <div class="tt-caption-text">${esc(item.body)}</div>
+            </div>
+
+            <aside class="tt-rail">
+              <div class="tt-avatar-wrap">
+                ${esc(initial)}
+                <button type="button" class="tt-avatar-plus" title="Follow">+</button>
+              </div>
+              <button type="button" class="tt-action-btn like-btn ${liked ? "liked" : ""}" data-id="${esc(item.id)}">
+                <span class="tt-action-icon">♥</span>
+                <span class="tt-action-count">${likeCount}</span>
+              </button>
+              <button type="button" class="tt-action-btn" data-open="createModal">
+                <span class="tt-action-icon">💬</span>
+                <span class="tt-action-count">${item.comments || 24}</span>
+              </button>
+              <button type="button" class="tt-action-btn share-btn" data-title="${esc(item.title)}" data-url="${esc(item.mediaUrl || location.href)}">
+                <span class="tt-action-icon">↗</span>
+                <span class="tt-action-count">Share</span>
+              </button>
+            </aside>
+          </section>
+        `;
+      }).join("");
+
+      setupVideoAutoplay();
+    }
+
+    async function syncFromFeedJson() {
+      const statusEl = document.getElementById("rssStatusLabel");
+      try {
+        const res = await fetch(`./feed.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const list = Array.isArray(data.items) ? data.items : [];
+        let added = 0;
+
+        for (const entry of list) {
+          const key = `json|${entry.title}|${entry.body}`;
+          if (addItem({
+            source: entry.source || "Feed",
+            title: entry.title || "",
+            body: entry.body || "",
+            image: entry.image || "",
+            mediaUrl: entry.mediaUrl || ""
+          }, key)) {
+            added++;
+          }
+        }
+
+        if (added > 0) renderFeed();
+        if (statusEl) statusEl.textContent = `feed.json synced (${list.length} items, +${added} new)`;
+      } catch {
+        if (statusEl) statusEl.textContent = "Feed ready";
+      }
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.add("open");
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    document.querySelectorAll("[data-close]").forEach(btn => {
+      btn.addEventListener("click", () => closeModal(btn.dataset.close));
+    });
+
+    document.querySelectorAll(".tt-modal").forEach(modal => {
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.remove("open");
+      });
+    });
+
+    document.getElementById("forYouBtn").addEventListener("click", () => {
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("feedContainer").scrollTo({ top: 0, behavior: "smooth" });
+      renderFeed();
+    });
+
+    document.getElementById("dockHome").addEventListener("click", () => {
+      searchQuery = "";
+      document.getElementById("feedContainer").scrollTo({ top: 0, behavior: "smooth" });
+      renderFeed();
+    });
+    document.getElementById("dockExplore").addEventListener("click", () => openModal("searchModal"));
+    document.getElementById("openSearchBtn").addEventListener("click", () => openModal("searchModal"));
+    document.getElementById("dockPlus").addEventListener("click", () => openModal("createModal"));
+    document.getElementById("dockInbox").addEventListener("click", syncFromFeedJson);
+    document.getElementById("dockMe").addEventListener("click", () => openModal("searchModal"));
+
+    document.getElementById("applySearchBtn").addEventListener("click", () => {
+      searchQuery = document.getElementById("searchInput").value;
+      closeModal("searchModal");
+      document.getElementById("feedContainer").scrollTo({ top: 0, behavior: "smooth" });
+      renderFeed();
+    });
+
+    document.getElementById("feedContainer").addEventListener("click", (e) => {
+      const muteBtn = e.target.closest(".tt-mute-btn");
+      if (muteBtn) {
+        globalMuted = !globalMuted;
+        document.querySelectorAll(".tt-slide-video").forEach(v => v.muted = globalMuted);
+        document.querySelectorAll(".tt-mute-btn").forEach(b => b.textContent = globalMuted ? "🔇" : "🔊");
+        return;
+      }
+
+      const likeBtn = e.target.closest(".like-btn");
+      if (likeBtn) {
+        const id = likeBtn.dataset.id;
+        const likes = readStore(KEY_LIKES, {});
+        likes[id] = !likes[id];
+        writeStore(KEY_LIKES, likes);
+        renderFeed();
+        return;
+      }
+
+      const openBtn = e.target.closest("[data-open]");
+      if (openBtn) {
+        openModal(openBtn.dataset.open);
+        return;
+      }
+
+      const shareBtn = e.target.closest(".share-btn");
+      if (shareBtn && navigator.share) {
+        navigator.share({
+          title: shareBtn.dataset.title || "TrustTime",
+          url: shareBtn.dataset.url || location.href
+        }).catch(() => {});
+        return;
+      }
+
+      const video = e.target.closest(".tt-slide-video");
+      if (video) {
+        const badge = video.parentElement.querySelector(".tt-play-badge");
+        if (video.paused) {
+          video.play().catch(() => {});
+          if (badge) badge.classList.remove("show");
+        } else {
+          video.pause();
+          if (badge) badge.classList.add("show");
+        }
+      }
+    });
+
+    document.getElementById("postForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const source = document.getElementById("sourceInput").value.trim() || "TrustTime";
+      const title = document.getElementById("headlineInput").value.trim();
+      const body = document.getElementById("detailsInput").value.trim();
+      const mediaUrl = document.getElementById("videoUrlInput").value.trim();
+      const image = document.getElementById("photoUrlInput").value.trim();
+
+      if (!body) return;
+
+      addItem({ source, title, body, image, mediaUrl });
+      e.target.reset();
+      closeModal("createModal");
+      renderFeed();
+      document.getElementById("feedContainer").scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    renderFeed();
+    syncFromFeedJson();
+  </script>
+</body>
+</html>
