@@ -1,44 +1,36 @@
 {
   "items": [
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Our guide to remaining NFL Week 15 games: Matchup previews, predictions, picks and nuggets",
-      "body": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, key stats and more for 15 games this weekend.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "body": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multi",
       "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
+      "mediaUrl": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
     },
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
-      "body": "The matchup is playoff-like for both teams, so let's look back at the biggest games at MetLife Stadium.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "body": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted",
       "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade"
+      "mediaUrl": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
     },
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Jaguars QB Lawrence remains in concussion protocol, won't play vs. Texans",
-      "body": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Space Station Festivities",
+      "body": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
       "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans"
+      "mediaUrl": "https://www.nasa.gov/image-article/space-station-festivities/"
     },
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
-      "body": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "body": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonf",
       "image": "",
-      "mediaUrl": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos"
-    },
-    {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Mississippi State CB Jones, projected 1st-rounder, to enter NFL draft",
-      "body": "Mississippi State CB Kelley Jones, a third-team All-America selection this season, is entering the NFL draft. He projects as a first-round pick by ESPN.",
-      "image": "",
-      "mediaUrl": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft"
+      "mediaUrl": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
     },
     {
       "source": "NASA",
@@ -49,76 +41,44 @@
       "mediaUrl": "https://science.nasa.gov/svs/eic-earth-science-technology-office/"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "body": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missio",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "How tricky will it be to scrap the House of Lords?",
+      "body": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "body": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrate",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "body": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its applica",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "body": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study t",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
+      "mediaUrl": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-      "body": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "body": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "body": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
+      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "body": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "body": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
+      "title": "Serbia raises death toll from arms factory explosions to 16 people",
+      "body": "Searches continue as European experts assess whether evacuated residents can safely return home.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Argentine lawmaker tears UK flag during Falklands debate",
-      "body": "An Argentine opposition lawmaker and Falklands war veteran, Aldo Leiva, tore up the UK flag in parliament.",
+      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "body": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/argentine-lawmaker-tears-uk-flag-during-falklands-debate?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
-      "body": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss"
     },
     {
       "source": "BBC World",
@@ -131,10 +91,18 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler",
-      "body": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "body": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+      "body": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -147,18 +115,50 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "body": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "body": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5177/live/39b86280-faf6-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-      "body": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "A day later, England show glimpses of new era",
+      "body": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55b/live/7e04e110-fb15-11f1-ba4c-1bc97b323afe.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "body": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "body": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Why Arsenal spent £850k to make Cushing head coach",
+      "body": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract at Denver Summit for £850,000.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Debutant Coates, 20, beats two-time winner Wright",
+      "body": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b23/live/5f1b38a0-faff-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
@@ -199,46 +199,6 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Superb England take charge of first Test in SA",
-      "body": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d93/live/063ae2d0-faf5-11f1-80c4-a99833a66197.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Football regulator opens investigation into Hull City",
-      "body": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Debutant Coates, 20, beats two-time winner Wright",
-      "body": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b23/live/5f1b38a0-faff-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Pochettino happy with Rashford talks over nightclub appearance",
-      "body": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "The vulnerability of Liverpool's new cult hero",
-      "body": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
