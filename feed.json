@@ -1,44 +1,20 @@
 {
   "items": [
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-      "body": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "body": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss"
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-      "body": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "A Gold View of the Blue Planet",
+      "body": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "body": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "New climate fund approves first tranche of $84m for five countries",
-      "body": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "body": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
+      "mediaUrl": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
     },
     {
       "source": "NASA",
@@ -65,25 +41,89 @@
       "mediaUrl": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "body": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capabili",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+      "body": "Heavy rains have killed people and left hundreds homeless in Tanzania’s largest city, Dar es Salaam.",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "body": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Europe’s far-right movements are gaining power. Can they work together?",
+      "body": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget.",
       "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+      "body": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Israelis block roads in violent anti-government protests",
+      "body": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Cuba strengthens defences as US military pressure mounts",
+      "body": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
+      "body": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever cl",
+      "image": "",
+      "mediaUrl": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
+      "body": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold.",
+      "image": "",
+      "mediaUrl": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
+      "body": "Looking to level up your content creation game in 2025? You're in the right place! The digital landscape has evolved dramatically, and AI tools have become essential for creators who want to stay ahead of the curve. In this guide, I'll show",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge5QgwLKWbavTUhIedQLI79z5BGD4h0ZoH4YMK6bGBL6fY4Je8R3GZurMZaJmtYirFS6pS-GgZD3xFAqfln8w8faEY2iDehndQNeez57DoiDsgYFJrIwMOLBjzcZiOJrqYDktm6pmRkwtprJChag0yQoeEZx1Pa_eKnt3kKzz69f-FSPWu_JXQxFq5Z8WZ/s72-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation.jpg",
+      "mediaUrl": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "LimeWire AI Studio Review 2023: Details, Pricing & Features",
+      "body": "In the rapidly advancing landscape of AI technology and innovation, LimeWire emerges as a unique platform in the realm of generative AI tools. This platform not only stands out from the multitude of existing AI tools but also brings a fresh",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjpMlV4umM2-ZY3vAwynTzCWwbk5_pjVyGQqGGftHzeOmpTyc4aYApxfanU29DyPfjUZz5ZhhDojKe8mpYUG6tcEezDQrg1NTDr8XOBequWD3LOpUKpea4AiaB5mhPpYZSxtk2lRfHnCSNhyphenhyphenXm53l80cTMNA_KtCMfDd9PQNzYWp6A4ylQJtUy_-7GpWsF/s72-w640-h354-c/limewire-studio.jpg",
+      "mediaUrl": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
+      "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
+      "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "body": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
@@ -91,10 +131,18 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "body": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "body": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb7/live/38baabd0-b7fe-11f1-bc1f-3f186ca4140c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "body": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -103,14 +151,6 @@
       "body": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "body": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -159,46 +199,6 @@
       "body": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
       "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
-      "body": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever cl",
-      "image": "",
-      "mediaUrl": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
-      "body": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold.",
-      "image": "",
-      "mediaUrl": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
-      "body": "Looking to level up your content creation game in 2025? You're in the right place! The digital landscape has evolved dramatically, and AI tools have become essential for creators who want to stay ahead of the curve. In this guide, I'll show",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge5QgwLKWbavTUhIedQLI79z5BGD4h0ZoH4YMK6bGBL6fY4Je8R3GZurMZaJmtYirFS6pS-GgZD3xFAqfln8w8faEY2iDehndQNeez57DoiDsgYFJrIwMOLBjzcZiOJrqYDktm6pmRkwtprJChag0yQoeEZx1Pa_eKnt3kKzz69f-FSPWu_JXQxFq5Z8WZ/s72-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation.jpg",
-      "mediaUrl": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "LimeWire AI Studio Review 2023: Details, Pricing & Features",
-      "body": "In the rapidly advancing landscape of AI technology and innovation, LimeWire emerges as a unique platform in the realm of generative AI tools. This platform not only stands out from the multitude of existing AI tools but also brings a fresh",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjpMlV4umM2-ZY3vAwynTzCWwbk5_pjVyGQqGGftHzeOmpTyc4aYApxfanU29DyPfjUZz5ZhhDojKe8mpYUG6tcEezDQrg1NTDr8XOBequWD3LOpUKpea4AiaB5mhPpYZSxtk2lRfHnCSNhyphenhyphenXm53l80cTMNA_KtCMfDd9PQNzYWp6A4ylQJtUy_-7GpWsF/s72-w640-h354-c/limewire-studio.jpg",
-      "mediaUrl": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
-      "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
-      "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
     }
   ]
 }
