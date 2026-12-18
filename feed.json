@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "body": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "body": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "body": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "body": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "body": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "body": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astrona",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "body": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey ",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/"
+    },
+    {
       "source": "NASA",
       "category": "Learning",
       "title": "Northern Coalsack Nebula",
@@ -25,60 +81,12 @@
       "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Terra’s Parting Shot",
-      "body": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "body": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a contex",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
-    },
-    {
-      "source": "Al Jazeera",
+      "source": "BBC World",
       "category": "News",
-      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-      "body": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-      "body": "Bruce's removal comes as Mike Waltz set to become White House press secretary, leaving a US leadership vacuum at the UN.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-      "body": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "body": "Amnesty International's report examines how US military personnel were relocated from bases to hotels across the Gulf.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "body": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss"
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "body": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -91,6 +99,14 @@
     {
       "source": "BBC World",
       "category": "News",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "body": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
       "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
       "body": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
@@ -99,26 +115,50 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "body": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "body": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "body": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "How debutant Tribe seized the day in the Bullring",
+      "body": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "body": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "body": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Third seed Price knocked out of World Championship",
+      "body": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "body": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+      "body": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
@@ -159,46 +199,6 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "How debutant Tribe seized the day in the Bullring",
-      "body": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16c2/live/10ef85a0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
-      "body": "British equestrian stars tell BBC Sport they are \"worried\" that the sport's disciplines have missed out on an automatic spot at the Brisbane 2032 Olympics.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b206/live/5a1590d0-fa4b-11f1-9e1b-4d8e13ed65dd.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "body": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Ex-England star Ince charged with assaulting police officer",
-      "body": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea23/live/70483a10-fa2d-11f1-89f2-4ff09550d950.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Olympic gold medallist Dixon dies aged 91",
-      "body": "Winter Olympic gold medallist Robin Dixon, known as Lord Glentoran, dies aged 91.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa05/live/44a65710-fa47-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
