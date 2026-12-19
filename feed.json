@@ -11,10 +11,18 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "body": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "body": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "US says thousands of Somali refugees could be deported",
+      "body": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -27,66 +35,106 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "body": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
       "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
       "body": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-      "body": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "body": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "body": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are ",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "body": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (R",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "body": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multi",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "body": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Bolivian teachers clash with police at rally against education reforms",
-      "body": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "body": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Secret burial sites found in Mexico amid outcry over missing",
-      "body": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "body": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-      "body": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "body": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Belgian inmates stage prison break worthy of cinema",
-      "body": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "body": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Somali refugees in the US face deportation under new plans",
+      "body": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "A day later, England show glimpses of new era",
-      "body": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f29/live/2b632350-fb32-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss"
+      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "body": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/daac/live/9412fbd0-fb7a-11f1-867e-272f5974891f.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard",
+      "body": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ac/live/73f72240-f701-11f1-a177-cdd300155b36.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
@@ -99,18 +147,10 @@
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "body": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "body": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "body": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
@@ -159,46 +199,6 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "body": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (R",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "body": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multi",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "body": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Space Station Festivities",
-      "body": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/image-article/space-station-festivities/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "body": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonf",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
     }
   ]
 }
