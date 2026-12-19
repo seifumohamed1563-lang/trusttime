@@ -41,6 +41,46 @@
       "mediaUrl": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
     },
     {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "body": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "body": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "body": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
+      "body": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "body": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+    },
+    {
       "source": "TechCrunch",
       "category": "Technology",
       "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
@@ -81,52 +121,20 @@
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "body": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "body": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "body": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "body": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "body": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
-    },
-    {
       "source": "BBC World",
       "category": "News",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "body": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "body": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -139,66 +147,58 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "body": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "body": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "body": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "body": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
+      "title": "US says thousands of Somali refugees could be deported",
+      "body": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Brook defended after ugly dismissal in first Test",
-      "body": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss"
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "body": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Greaves last woman standing as Chisnall beats Ashton",
-      "body": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a88/live/cbcf0560-fbc4-11f1-9370-d5018922a27d.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss"
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "body": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "body": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "body": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Emotional Root leads England before Ackerman ton",
-      "body": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a60f/live/dabcb860-fba6-11f1-9e45-9b61e08bd868.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss"
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "body": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Ford guides Sale to shock win at leaders Leicester",
-      "body": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/675b/live/42bf8070-fbcd-11f1-9370-d5018922a27d.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss"
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "body": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
