@@ -1,84 +1,44 @@
 {
   "items": [
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "body": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "body": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "body": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "body": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "US says thousands of Somali refugees could be deported",
-      "body": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
-      "body": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "body": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss"
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-      "body": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "body": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are ",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "body": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "body": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (R",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "body": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "body": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multi",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "body": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "body": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
     },
     {
       "source": "TechCrunch",
@@ -121,44 +81,124 @@
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
     },
     {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Funeral home worker Sevada aiming to shock Littler",
-      "body": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a19/live/4a57c9d0-fbac-11f1-9e45-9b61e08bd868.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss"
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+      "body": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+      "body": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "body": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "body": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "body": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "body": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "body": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "body": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "body": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "body": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "New Zealand lead despite another Head century",
-      "body": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb41/live/2b6125e0-fb92-11f1-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
+      "title": "Brook defended after ugly dismissal in first Test",
+      "body": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "body": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
+      "title": "Greaves last woman standing as Chisnall beats Ashton",
+      "body": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a88/live/cbcf0560-fbc4-11f1-9370-d5018922a27d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Beauden who? Russell shows off Prem star quality",
-      "body": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc92/live/26feab90-fb91-11f1-a1d8-b3d45388d01f.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss"
+      "title": "Jaissle's improving Newcastle are Premier League's best away team",
+      "body": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "body": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
+      "title": "Emotional Root leads England before Ackerman ton",
+      "body": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a60f/live/dabcb860-fba6-11f1-9e45-9b61e08bd868.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Ford guides Sale to shock win at leaders Leicester",
+      "body": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/675b/live/42bf8070-fbcd-11f1-9370-d5018922a27d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
