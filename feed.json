@@ -1,11 +1,51 @@
 {
   "items": [
     {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "body": "Before talks with US president, Israel’s new prime minister says troops will remain entrenched in Gaza.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "body": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Algerian goalkeeper praised for helping collapsed opponent",
+      "body": "Algerian goalkeeper praised for helping collapsed opponent",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "How severe is Iran’s energy crisis as winter sets in?",
+      "body": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+      "body": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss"
+    },
+    {
       "source": "BBC World",
       "category": "News",
-      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "body": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -19,146 +59,66 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "body": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+      "title": "Jordan executes three men over deadly church shooting",
+      "body": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
       "title": "Vance calls out hecklers as he's booed at conservative conference",
       "body": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-      "body": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "body": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "body": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "body": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "body": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
+      "title": "New Zealand declare to set up thrilling finish v Australia",
+      "body": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "body": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/53aa/live/5a76c380-fbd3-11f1-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
+      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+      "body": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73f1/live/52d2f930-fac7-11f1-ae35-e9a3296410f4.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-      "body": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "body": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Coventry earn late point to extend Bournemouth's winless run",
-      "body": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89dd/live/e8172b20-fbde-11f1-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Heavy rain triggers powerful mudslide in Ecuador",
-      "body": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "body": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-      "body": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "US strike on alleged drug boat in Caribbean kills four",
-      "body": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Australia’s Department of Home Affairs hit by cyberattack",
-      "body": "Australia’s most powerful government department has come under cyber attack.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
-      "body": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever cl",
-      "image": "",
-      "mediaUrl": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
-      "body": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold.",
-      "image": "",
-      "mediaUrl": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
-      "body": "Looking to level up your content creation game in 2025? You're in the right place! The digital landscape has evolved dramatically, and AI tools have become essential for creators who want to stay ahead of the curve. In this guide, I'll show",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge5QgwLKWbavTUhIedQLI79z5BGD4h0ZoH4YMK6bGBL6fY4Je8R3GZurMZaJmtYirFS6pS-GgZD3xFAqfln8w8faEY2iDehndQNeez57DoiDsgYFJrIwMOLBjzcZiOJrqYDktm6pmRkwtprJChag0yQoeEZx1Pa_eKnt3kKzz69f-FSPWu_JXQxFq5Z8WZ/s72-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation.jpg",
-      "mediaUrl": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "LimeWire AI Studio Review 2023: Details, Pricing & Features",
-      "body": "In the rapidly advancing landscape of AI technology and innovation, LimeWire emerges as a unique platform in the realm of generative AI tools. This platform not only stands out from the multitude of existing AI tools but also brings a fresh",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjpMlV4umM2-ZY3vAwynTzCWwbk5_pjVyGQqGGftHzeOmpTyc4aYApxfanU29DyPfjUZz5ZhhDojKe8mpYUG6tcEezDQrg1NTDr8XOBequWD3LOpUKpea4AiaB5mhPpYZSxtk2lRfHnCSNhyphenhyphenXm53l80cTMNA_KtCMfDd9PQNzYWp6A4ylQJtUy_-7GpWsF/s72-w640-h354-c/limewire-studio.jpg",
-      "mediaUrl": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html"
-    },
-    {
-      "source": "TechCrunch",
-      "category": "Technology",
-      "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
-      "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
-      "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "body": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "NASA",
@@ -199,6 +159,46 @@
       "body": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multi",
       "image": "",
       "mediaUrl": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
+      "body": "What if you could ask your AI assistant how any app works and get a real answer, backed by evidence, without ever seeing the source code? You use an app, tap a feature, and wonder how it was built. Maybe it is a fast search bar, a clever cl",
+      "image": "",
+      "mediaUrl": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
+      "body": "Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold.",
+      "image": "",
+      "mediaUrl": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
+      "body": "Looking to level up your content creation game in 2025? You're in the right place! The digital landscape has evolved dramatically, and AI tools have become essential for creators who want to stay ahead of the curve. In this guide, I'll show",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge5QgwLKWbavTUhIedQLI79z5BGD4h0ZoH4YMK6bGBL6fY4Je8R3GZurMZaJmtYirFS6pS-GgZD3xFAqfln8w8faEY2iDehndQNeez57DoiDsgYFJrIwMOLBjzcZiOJrqYDktm6pmRkwtprJChag0yQoeEZx1Pa_eKnt3kKzz69f-FSPWu_JXQxFq5Z8WZ/s72-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation.jpg",
+      "mediaUrl": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "LimeWire AI Studio Review 2023: Details, Pricing & Features",
+      "body": "In the rapidly advancing landscape of AI technology and innovation, LimeWire emerges as a unique platform in the realm of generative AI tools. This platform not only stands out from the multitude of existing AI tools but also brings a fresh",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjpMlV4umM2-ZY3vAwynTzCWwbk5_pjVyGQqGGftHzeOmpTyc4aYApxfanU29DyPfjUZz5ZhhDojKe8mpYUG6tcEezDQrg1NTDr8XOBequWD3LOpUKpea4AiaB5mhPpYZSxtk2lRfHnCSNhyphenhyphenXm53l80cTMNA_KtCMfDd9PQNzYWp6A4ylQJtUy_-7GpWsF/s72-w640-h354-c/limewire-studio.jpg",
+      "mediaUrl": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html"
+    },
+    {
+      "source": "TechCrunch",
+      "category": "Technology",
+      "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
+      "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
+      "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
     }
   ]
 }
