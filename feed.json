@@ -3,18 +3,18 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "body": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "body": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "body": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "body": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -27,34 +27,90 @@
     {
       "source": "BBC World",
       "category": "News",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "body": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
       "title": "Two polar bears killed in Iceland after rare sighting in country",
       "body": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
+      "source": "Al Jazeera",
       "category": "News",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "body": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
+      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+      "body": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Six-storey building collapses in Konya, Turkiye",
+      "body": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Poland detains four suspected of Russia-linked arson plots",
+      "body": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "body": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "body": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-      "body": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "body": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "England assistant Barry on Ipswich job shortlist",
-      "body": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss"
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "body": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Self, 17, wins thriller but Aspinall out of Worlds",
+      "body": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2499/live/9ae41f10-fd92-11f1-9c9f-3f809446a442.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "body": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
@@ -65,100 +121,44 @@
       "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
-      "body": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0418/live/f1c66c50-fd2b-11f1-92be-130b135e015a.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Burnley under transfer embargo for late accounts",
-      "body": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-      "body": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "body": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mar",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-      "body": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Will Benjamin Netanyahu be able to make a comeback?",
-      "body": "Israel’s former prime minister calls on supporters to demonstrate.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "body": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Sudan gold mine collapse kills at least 30 people",
-      "body": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss"
+      "mediaUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
     },
     {
       "source": "NASA",
       "category": "Learning",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "body": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars cam",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "body": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contra",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+      "mediaUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
     },
     {
       "source": "NASA",
       "category": "Learning",
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "body": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "body": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal",
       "image": "",
-      "mediaUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+      "mediaUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
     },
     {
       "source": "NASA",
       "category": "Learning",
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "body": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascin",
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "body": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
       "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+      "mediaUrl": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
     },
     {
       "source": "NASA",
       "category": "Learning",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "body": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "body": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
       "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "body": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+      "mediaUrl": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
     },
     {
       "source": "TechCrunch",
