@@ -1,6 +1,150 @@
 {
   "items": [
     {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "body": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Maradona’s medical team sentenced over football legend’s death",
+      "body": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+      "body": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Are Hezbollah protests an existential fight?",
+      "body": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Blackouts and high prices dim Christmas in Cuba",
+      "body": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "body": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Anderson celebrates birthday with win over Smith",
+      "body": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4cb/live/de0635e0-fe4a-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "body": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646d/live/b4043e80-fe28-11f1-8a12-ff4890b186c7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Brook to come out of retirement to face Eubank in Manchester",
+      "body": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Man Utd consider move for England striker Toney",
+      "body": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "body": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for build",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "body": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area ",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "body": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "body": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mar",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "body": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contra",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "body": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "body": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "source": "BBC World",
       "category": "News",
       "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
@@ -15,110 +159,6 @@
       "body": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "body": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "body": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "body": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "body": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "body": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Brook to come out of retirement to face Eubank in Manchester",
-      "body": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
-      "body": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b152/live/bbb81120-fd41-11f1-857b-116d6e26972c.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Newcastle centre Hutchison retires aged 28",
-      "body": "Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0865/live/b1595be0-fdfe-11f1-b16b-6d56b4275ee4.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Maradona doctors given prison terms of up to 10 years over his death",
-      "body": "Six members of the Argentinean football legend's medical team were convicted on charges related to his death in 2020.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "body": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Diego Maradona: The people’s anti-colonial footballer",
-      "body": "Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "India’s coal mine disaster: Families clash with government over delays",
-      "body": "Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-      "body": "Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss"
     },
     {
       "source": "TechCrunch",
@@ -159,46 +199,6 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "body": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area ",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "body": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "body": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mar",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "body": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contra",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "body": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
     }
   ]
 }
