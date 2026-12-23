@@ -1,44 +1,124 @@
 {
   "items": [
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-      "body": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "body": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier ",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "body": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Spa",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "body": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for build",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "body": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area ",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "body": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Maradona’s medical team sentenced over football legend’s death",
-      "body": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "body": "US president meets Israel's Eisenkot in Florida, says he would back Israel if it acts against Hamas for not disarming.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-      "body": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
+      "title": "Anti-Eisenkot government protests in Israel",
+      "body": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Are Hezbollah protests an existential fight?",
-      "body": "“Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.",
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "body": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Blackouts and high prices dim Christmas in Cuba",
-      "body": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "body": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "SpaceX completes historic double-catch of orbital rocket",
+      "body": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "body": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "body": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "body": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "body": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
@@ -79,86 +159,6 @@
       "body": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
       "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "body": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for build",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "body": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area ",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "body": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "body": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mar",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "body": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contra",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-      "body": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "body": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "body": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "body": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "body": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
