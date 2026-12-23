@@ -1,44 +1,12 @@
 {
   "items": [
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "body": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "body": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laborator",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-      "body": "The country recorded its first case in October, linked to a traveller who came to Kenya from the DRC.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Iran’s strategy for a wider war and building economic resilience",
-      "body": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-      "body": "England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-      "body": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
     },
     {
       "source": "NASA",
@@ -60,7 +28,7 @@
       "source": "NASA",
       "category": "Learning",
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-      "body": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascina",
+      "body": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating univers",
       "image": "",
       "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
     },
@@ -71,54 +39,6 @@
       "body": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier ",
       "image": "",
       "mediaUrl": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "body": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Spa",
-      "image": "",
-      "mediaUrl": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Robinson ranked world's best bowler - two years after nearly retiring",
-      "body": "Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b211/live/2ffe9730-fed1-11f1-839e-310ed0f73c2d.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-      "body": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Why are players complaining of an Ally Pally draught?",
-      "body": "Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c0/live/f451a4c0-fed0-11f1-839e-310ed0f73c2d.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "body": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "A broken jaw and a thriving business - why is Paul still fighting?",
-      "body": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f44e/live/dc2b4730-fa1f-11f1-a380-ff5aea4ad335.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -133,7 +53,7 @@
       "category": "News",
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "body": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31e9/live/b5fc1c30-feff-11f1-83aa-1be806eb3ef7.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -159,6 +79,46 @@
       "body": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "body": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+      "body": "Canada summons Moscow's ambassador to Ottawa after Russian drone hit a Canadian diplomatic residential building.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Is Iran’s influence in the Middle East waning?",
+      "body": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "‘Toyflation’ hits Christmas gift prices in US",
+      "body": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "body": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
     },
     {
       "source": "TechCrunch",
@@ -199,6 +159,46 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "body": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Doumbe charges Paul at chaotic weigh-in",
+      "body": "Cedric Doumbe charges Jake Paul during a heated weigh-in before their cruiserweight fight in Dubai.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed03/live/6992b160-fef5-11f1-b2da-2b3f653cd9b4.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "body": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Firefighter & guide-dog raiser Soutar battles through",
+      "body": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+      "body": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
