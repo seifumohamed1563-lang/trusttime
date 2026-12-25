@@ -1,84 +1,44 @@
 {
   "items": [
     {
-      "source": "BBC World",
+      "source": "Al Jazeera",
       "category": "News",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "body": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "body": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "body": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "body": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "body": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+      "body": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "body": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "body": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-      "body": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "body": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Iraq’s prime minister says army to be deployed across country",
-      "body": "Ali al-Zaidi's government is working to bring armed groups under state control and combat corruption.",
+      "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+      "body": "US immigration lawyer Afia Yunus told Al Jazeera that Somali refugees can still pursue other forms of legal relief.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
-      "body": "Australia, who trail 1-0 in four-match series, make four changes to their team for the Test in Melbourne.",
+      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+      "body": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Moment building collapses in Egypt’s Assiut governorate",
-      "body": "A surveillance camera captures the moment a three-story residential building collapsed in Egypt’s Assiut governorate.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss"
     },
     {
       "source": "NASA",
@@ -119,6 +79,46 @@
       "body": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laborator",
       "image": "",
       "mediaUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "body": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "body": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "China warns of global economic chaos over US chip law",
+      "body": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "body": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "body": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
@@ -163,34 +163,10 @@
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "body": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-      "body": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Paul knocked out before farcical KSI confrontation",
-      "body": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Draper won't make injury comeback in Australia",
-      "body": "Jack Draper decides against making a January comeback from injury at Australian Open.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "body": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
@@ -199,6 +175,30 @@
       "body": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
       "mediaUrl": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "The 26 best sports photos of 2026 - and the stories behind them",
+      "body": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8867/live/158e4fb0-006d-11f2-a0cc-073e40b85231.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "body": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "When England's players held a Christmas panto",
+      "body": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
