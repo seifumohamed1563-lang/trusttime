@@ -1,92 +1,36 @@
 {
   "items": [
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Bills clear path to No. 1 seed with thrilling win over Broncos",
-      "body": "Buffalo just needs one win or a Denver loss in the final two games to wrap up the top seed.",
-      "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50880329/broncos-bills-christmas-day-afc-top-seed"
-    },
-    {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Bronny defends LeBron, bests dad in NBA's first father-son duel",
-      "body": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper.",
-      "image": "",
-      "mediaUrl": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel"
-    },
-    {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Packers' Franklin adamant he did not try to injure Bears RB Monangai",
-      "body": "Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.",
-      "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai"
-    },
-    {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall",
-      "body": "Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.",
-      "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss"
-    },
-    {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "JSN torches All-Pro McDuffie to keep pace for single-season receiving record",
-      "body": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
-      "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "body": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "body": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-      "body": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "The reasons behind Liverpool's curious running stats",
-      "body": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Chohan taken to hospital after collision with team-mate",
-      "body": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7206/live/07121b90-012d-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss"
+      "source": "BBC World",
+      "category": "News",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "body": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "body": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "body": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "body": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "body": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -97,68 +41,84 @@
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
+      "source": "Al Jazeera",
       "category": "News",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "body": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "body": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-      "body": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "body": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
-      "body": "Interior minister orders security units to deploy after the Iran-backed group warns residents to stay away from area.",
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "body": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "body": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "body": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-      "body": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+      "body": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "body": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "body": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "India’s women Gen Z protesters fighting for change",
-      "body": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Bavuma battles before England dismiss South Africa for 247",
+      "body": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "body": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Six-try Bristol beat Newcastle to go top of Prem",
+      "body": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeb9/live/bd9f4260-014c-11f2-b31d-41f86b6a9378.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Lulamba becomes joint-youngest King George winner",
+      "body": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Boundary pegs removed after injury to Root",
+      "body": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1e/live/d4a0e680-0151-11f2-b31d-41f86b6a9378.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "NASA",
