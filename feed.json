@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "body": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "body": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "body": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "body": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "body": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating ",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+    },
+    {
       "source": "NASA",
       "category": "Learning",
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
@@ -33,132 +81,84 @@
       "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "body": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, an",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+      "body": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
       "image": "",
-      "mediaUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Arab bus driver attacked by group of yeshiva Jews",
-      "body": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "title": "Trump has not lost his power to shape US politics",
+      "body": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "body": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "title": "One killed as two trains collide in northern Egypt",
+      "body": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-      "body": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+      "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+      "body": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "body": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+      "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+      "body": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "body": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "body": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "body": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "body": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "body": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "body": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "body": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Contentious Hull equaliser earns draw with Liverpool",
-      "body": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+      "title": "The basketball player who has a whole tribe watching him",
+      "body": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "body": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
+      "title": "'She's world class' - Greaves' stock continues to rise",
+      "body": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1810/live/d9864300-fd4d-11f1-846a-eb263a05727a.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Gruev howler condemns Leeds to defeat at Villa",
-      "body": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss"
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "body": "How Newcastle and Man City players rated following their Premier League match.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC Sport",
       "category": "Sports",
-      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-      "body": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss"
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "body": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
