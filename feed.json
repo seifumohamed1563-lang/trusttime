@@ -1,44 +1,44 @@
 {
   "items": [
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Follow live: 49ers, Chiefs battling at Arrowhead Stadium",
-      "body": "null",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Three explosions in Beirut’s southern suburbs",
+      "body": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
       "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss"
     },
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Jets QB Smith screams at Pats' defense after he injures knee on low hit",
-      "body": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "body": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
       "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out"
+      "mediaUrl": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss"
     },
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Source: Ole Miss' Thomas changes mind, won't be taking UNC GM job",
-      "body": "Ole Miss general manager Austin Thomas has changed his mind and has decided not to take the North Carolina football GM job, a source confirmed to ESPN.",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+      "body": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
       "image": "",
-      "mediaUrl": "https://www.espn.com/college-football/story/_/id/50893710/ole-miss-austin-thomas-taking-unc-gm-job"
+      "mediaUrl": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
     },
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Spurs holding out Wembanyama due to sprained ankle",
-      "body": "The Spurs have ruled out Victor Wembanyama against the Hawks due to a sprained left ankle suffered Christmas Day against the Knicks.",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "body": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
       "image": "",
-      "mediaUrl": "https://www.espn.com/nba/story/_/id/50892707/spurs-holding-victor-wembanyama-due-sprained-ankle"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
     },
     {
-      "source": "ESPN",
-      "category": "Sports",
-      "title": "Hash it out: Misdrawn lines repainted before Saints host Cardinals",
-      "body": "The field crew at the Caesars Superdome had to repaint the hashmarks on Sunday morning before the Saints' game against the Cardinals.",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "body": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
       "image": "",
-      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50892515/superdome-crew-repaints-hashmarks-alignment-error"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss"
     },
     {
       "source": "NASA",
@@ -81,52 +81,28 @@
       "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
     },
     {
-      "source": "Al Jazeera",
+      "source": "BBC World",
       "category": "News",
-      "title": "Serbia’s student-backed Saicic projected to win presidential election",
-      "body": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-      "body": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "body": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Can Iraq’s PM bring armed factions under government control?",
-      "body": "He has pledged to end their activities within six months.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-      "body": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss"
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "body": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
       "category": "News",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "body": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "BBC World",
@@ -139,66 +115,10 @@
     {
       "source": "BBC World",
       "category": "News",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "body": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "body": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "body": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Watch: Match of the Day",
-      "body": "Highlights from three games as the festive Premier League fixtures continue.",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvtr10.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/iplayer/episode/m0035zc4?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Disasi header earns Palace deserved draw against Arsenal",
-      "body": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Rashford scores stunner as Man Utd beat Forest",
-      "body": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "body": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "body": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "body": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
@@ -239,6 +159,46 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Disasi header earns Palace deserved draw against Arsenal",
+      "body": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Rashford scores stunner as Man Utd beat Forest",
+      "body": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "body": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "body": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "How Rashford gave Man Utd something different in number nine role",
+      "body": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
