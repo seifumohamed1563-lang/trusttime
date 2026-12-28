@@ -3,6 +3,14 @@
     {
       "source": "BBC World",
       "category": "News",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "body": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "body": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
@@ -33,52 +41,100 @@
       "mediaUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "body": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "body": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c008/live/620ef460-02da-11f2-84ce-9bba6ea5f2eb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Horner in the running to be Ferrari team boss",
+      "body": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6c0/live/a41f46d0-0202-11f2-a9ee-63164e9a10c6.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "body": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "body": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Anderson through but Self's dream run ends",
+      "body": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fa3/live/59191e00-02d3-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
-      "body": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+      "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+      "body": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
-      "body": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+      "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+      "body": "Ousted prime minister seeks to return despite facing death sentence at home.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
-      "body": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+      "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+      "body": "Authorities in French Camp describe the shooting incident as isolated, with no ongoing threat to public safety.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Basketball court set on fire by flares during Turkish women’s cup final",
-      "body": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
+      "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "body": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "body": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "body": "Congressional Democrats vow action as international law experts call on the international community to condemn.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "body": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "body": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashe",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
     },
     {
       "source": "NASA",
@@ -103,62 +159,6 @@
       "body": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating ",
       "image": "",
       "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "body": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
-    },
-    {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "body": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Greaves makes history with win to reach last 16",
-      "body": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Blundell hits century as New Zealand punish Australia - third Test scorecard",
-      "body": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b90/live/60b43c40-fd7d-11f1-b462-6bbda1ac84cb.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "England call up spinner Leach for third Test",
-      "body": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69eb/live/4f5e4790-0298-11f2-8bae-f330ea4b322a.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-      "body": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5417/live/8cecac90-028a-11f2-8600-cf8e94688b59.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "body": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
