@@ -1,44 +1,100 @@
 {
   "items": [
     {
-      "source": "Al Jazeera",
+      "source": "BBC World",
       "category": "News",
-      "title": "Three explosions in Beirut’s southern suburbs",
-      "body": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss"
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "body": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "body": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "body": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-      "body": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+      "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+      "body": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-      "body": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+      "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+      "body": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
-      "body": "Source of explosions in Hezbollah stronghold unclear as Lebanese and Israeli security sources offer conflicting reports.",
+      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "body": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Third Christmas stampede in Nigeria kills 12",
-      "body": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period.",
+      "title": "Basketball court set on fire by flares during Turkish women’s cup final",
+      "body": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "body": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "body": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Counting Down to 2027: Four",
+      "body": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
     },
     {
       "source": "NASA",
@@ -65,60 +121,44 @@
       "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "body": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Greaves makes history with win to reach last 16",
+      "body": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f72/live/2d03b9f0-0243-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "body": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinati",
-      "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Blundell hits century as New Zealand punish Australia - third Test scorecard",
+      "body": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b90/live/60b43c40-fd7d-11f1-b462-6bbda1ac84cb.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "body": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "England call up spinner Leach for third Test",
+      "body": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69eb/live/4f5e4790-0298-11f2-8bae-f330ea4b322a.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "body": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6b3/live/a6d1e250-ff52-11f1-a507-d7db742bae3e.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "body": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5417/live/8cecac90-028a-11f2-8600-cf8e94688b59.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "body": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "body": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-      "body": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "body": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
@@ -159,46 +199,6 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Disasi header earns Palace deserved draw against Arsenal",
-      "body": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Rashford scores stunner as Man Utd beat Forest",
-      "body": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "body": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Should Arsenal's goal have been ruled out for handball?",
-      "body": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "How Rashford gave Man Utd something different in number nine role",
-      "body": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
