@@ -1,124 +1,52 @@
 {
   "items": [
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "body": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "body": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "body": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "body": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "body": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
+      "source": "ESPN",
       "category": "Sports",
-      "title": "Australian rules player Impey dies in boat accident",
-      "body": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a57/live/f3cb76b0-0363-11f2-aad7-afc42b7c34d6.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss"
+      "title": "Sources: Davis to Warriors, Draymond to Wizards in 4-player blockbuster trade",
+      "body": "The Warriors have acquired Anthony Davis in a blockbuster deal that sends Draymond Green to the Wizards, sources told ESPN's Shams Charania.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
     },
     {
-      "source": "BBC Sport",
+      "source": "ESPN",
       "category": "Sports",
-      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "body": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss"
+      "title": "Sources: Giants' McCarthy has fractured thumb; Winston takes over as QB1",
+      "body": "Giants QB J.J. McCarthy has a fractured right thumb and could require surgery, sources told ESPN and NFL Network.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50910489/sources-giants-qb-jj-mccarthy-fractured-thumb"
     },
     {
-      "source": "BBC Sport",
+      "source": "ESPN",
       "category": "Sports",
-      "title": "Konate on Liverpool exit and wanting to become best in the world",
-      "body": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eb7/live/db854f30-035f-11f2-a3f2-9da47e927ae1.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss"
+      "title": "Cardinals fire GM Ossenfort after going 19-47 during his tenure",
+      "body": "The Cardinals have fired general manager Monti Ossenfort, the team announced Tuesday.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50911343/cardinals-fire-gm-monti-ossenfort-four-seasons"
     },
     {
-      "source": "BBC Sport",
+      "source": "ESPN",
       "category": "Sports",
-      "title": "Smith keeps Australia afloat against New Zealand - third Test scorecard",
-      "body": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b90/live/60b43c40-fd7d-11f1-b462-6bbda1ac84cb.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss"
+      "title": "Skattebo downplays sideline exchange with Harbaugh, but frustrated over MNF role",
+      "body": "Giants RB Cam Skattebo dismissed his sideline interaction with John Harbaugh as \"nothing too crazy,\" saying the moment was a \"player-coach\" exchange.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange"
     },
     {
-      "source": "BBC Sport",
+      "source": "ESPN",
       "category": "Sports",
-      "title": "The potential striker signings that could save a club's season",
-      "body": "BBC Sport looks at some of the strikers who could be available this January.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss"
+      "title": "Blazers' Lillard to play after missing 14 games due to calf, blood clot concern",
+      "body": "Blazers guard Damian Lillard is expected to return Tuesday vs. the Nets after missing 14 games for an issue with his right calf that caused blood clot concerns.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nba/story/_/id/50911182/blazers-damian-lillard-blood-clot-concern-cleared-play"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-      "body": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "body": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) X",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "The Cuba attack: A desperate attempt to distract",
-      "body": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-      "body": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Cubans describe shrapnel falling on homes during US attack",
-      "body": "Cubans describe shrapnel falling on homes during US attack",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
-      "body": "New EU rules demand proof of where cocoa was grown but do not require farmers to be paid for providing it.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
     },
     {
       "source": "NASA",
@@ -153,12 +81,124 @@
       "mediaUrl": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "body": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashe",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+      "body": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "body": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+      "body": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+      "body": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "body": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
+      "image": "",
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "US strike on Havana in maps and images",
+      "body": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "body": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "body": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "body": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "body": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "body": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc0/live/8d1ce5a0-038d-11f2-961e-b970dd85c568.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "England crumble to huge defeat in second Test",
+      "body": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f51c/live/bae8ef10-0388-11f2-961e-b970dd85c568.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Bunting sends Barney packing as Chisnall wins again",
+      "body": "Stephen Bunting beats Raymond van Barneveld in the World Darts Championship on Tuesday afternoon while Dave Chisnall's resurgence continues and youth champion Cam Crabtree wins again.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1e2/live/7db0f100-03a2-11f2-9391-51c9875fea60.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "body": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "body": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a113/live/5eb52350-0390-11f2-961e-b970dd85c568.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
