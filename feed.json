@@ -1,44 +1,124 @@
 {
   "items": [
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "body": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "body": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "body": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versi",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+      "body": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+      "mediaUrl": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "body": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environmen",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+      "body": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Snowy Chicago",
-      "body": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Who can hold the US accountable for the Havana strike?",
+      "body": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/image-article/snowy-chicago/"
+      "mediaUrl": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "body": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+      "body": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
       "image": "",
-      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+      "mediaUrl": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "body": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "body": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+      "body": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "body": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "body": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "body": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "body": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "body": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "body": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af6f/live/969287a0-03c6-11f2-857b-116d6e26972c.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "body": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
@@ -81,124 +161,44 @@
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
     },
     {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "body": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "body": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "body": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "body": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b1c/live/21cb61b0-046d-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-      "body": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "body": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-      "body": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-      "body": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af6f/live/969287a0-03c6-11f2-857b-116d6e26972c.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
-      "body": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-      "body": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e81f/live/12a85290-04a6-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-      "body": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "body": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinati",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss"
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "body": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Counting Down to 2027: One",
+      "body": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+      "mediaUrl": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "body": "This is a breaking news story.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "body": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "body": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "body": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versi",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Hong Kong lights up skies with its largest-ever drone show",
-      "body": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+      "source": "NASA",
+      "category": "Learning",
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "body": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environmen",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss"
+      "mediaUrl": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
     }
   ]
 }
