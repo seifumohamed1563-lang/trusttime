@@ -1,124 +1,84 @@
 {
   "items": [
     {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "body": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "2027 and Still Counting",
+      "body": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "body": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leader",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/news-release/nasa/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "body": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus sh",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "body": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The ",
+      "image": "",
+      "mediaUrl": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+    },
+    {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-      "body": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "title": "New Year protests erupt in Berlin over house evictions",
+      "body": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Trump announces 15 percent tariff on copper imports to US",
-      "body": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "body": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Nigeria recalls UN ambassador over Cuba remarks",
-      "body": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+      "body": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "European leaders address war, economic challenges in New Year messages",
-      "body": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "title": "Israeli attacks in Gaza kill 14, including two children",
+      "body": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Betting on the Cuba strike: What we know",
-      "body": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "title": "From Havana: Cuba on edge amid fears of another US attack",
+      "body": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "body": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "body": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "body": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "body": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "The men's footballers who could be on the move in January",
-      "body": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "body": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "body": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Tribe could have lost some sight in right eye without Christmas operation",
-      "body": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-      "body": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss"
+      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss"
     },
     {
       "source": "TechCrunch",
@@ -159,6 +119,86 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "The men's footballers who could be on the move in January",
+      "body": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Will 2027 finally see a new name on the Rugby World Cup?",
+      "body": "Across the Rugby World Cup's 10 tournaments, there have only been four different winners and only one from the northern hemisphere. Will the 2027 edition see new champions crowned?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6dbe/live/43618b70-fdff-11f1-b16b-6d56b4275ee4.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "The rising cost of running a marathon",
+      "body": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8117/live/f2038b00-f3d8-11f1-a11e-7d1d67700488.png",
+      "mediaUrl": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "England face Ireland, France and Italy in World Cup warm-ups",
+      "body": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2c1/live/69c42740-05bc-11f2-86e8-45d32d4a2c92.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "body": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "body": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "body": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "body": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "body": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "body": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
