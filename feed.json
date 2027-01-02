@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "source": "ESPN",
+      "category": "Sports",
+      "title": "Connelly: The Georgia machine rolls on, and Notre Dame survives an Iowa'ing",
+      "body": "The quarterfinals present underdogs, stylistic battles and star QBs. Here's how they're playing out.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis"
+    },
+    {
+      "source": "ESPN",
+      "category": "Sports",
+      "title": "First look at the CFP semifinals: Previewing Notre Dame-Utah",
+      "body": "An early look at each semifinal matchup and how each team can advance to the national championship.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/college-football/story/_/id/50938931/cfp-playoff-semifinal-first-look-preview"
+    },
+    {
+      "source": "ESPN",
+      "category": "Sports",
+      "title": "Dunleavy: Porzingis' no-show was 'lowbrow move,' put Warriors in tough spot",
+      "body": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put the Warriors in a difficult spot.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow"
+    },
+    {
+      "source": "ESPN",
+      "category": "Sports",
+      "title": "Lions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'",
+      "body": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health"
+    },
+    {
+      "source": "ESPN",
+      "category": "Sports",
+      "title": "Steph 'still a little numb' after Warriors' trade of Draymond",
+      "body": "Steph Curry and coach Steve Kerr both made it clear Friday evening that they were not part of the decision to trade Draymond Green for Anthony Davis.",
+      "image": "",
+      "mediaUrl": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "body": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "body": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "body": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "body": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC World",
+      "category": "News",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "body": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "NASA",
+      "category": "Learning",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "body": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating u",
+      "image": "",
+      "mediaUrl": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+    },
+    {
       "source": "NASA",
       "category": "Learning",
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
@@ -33,52 +121,84 @@
       "mediaUrl": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
     },
     {
-      "source": "NASA",
-      "category": "Learning",
-      "title": "Artemis III SLS Short Stack Rolls Out",
-      "body": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The ",
+      "source": "Al Jazeera",
+      "category": "News",
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "body": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
       "image": "",
-      "mediaUrl": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+      "mediaUrl": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-      "body": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "body": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-      "body": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+      "title": "Colombia’s president says strike on drug trafficking group kills 31",
+      "body": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-      "body": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "body": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss"
     },
     {
       "source": "Al Jazeera",
       "category": "News",
-      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "body": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "title": "Brighton vs Manchester United LIVE: Premier League",
+      "body": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
       "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+      "mediaUrl": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss"
     },
     {
-      "source": "Al Jazeera",
-      "category": "News",
-      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "body": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-      "image": "",
-      "mediaUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "body": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "My family received death threats - Calvert-Lewin",
+      "body": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "Littler to face Humphries in titanic semi-final tie",
+      "body": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "body": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC Sport",
+      "category": "Sports",
+      "title": "The sidearm men - meet England's secret weapons",
+      "body": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fef4/live/627d4020-0607-11f2-9482-1fe8b740ebf2.jpg",
+      "mediaUrl": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss"
     },
     {
       "source": "TechCrunch",
@@ -119,86 +239,6 @@
       "body": "In this article, we explore the top 10 AI tools that are driving innovation and efficiency in various industries. These tools are designed to automate repetitive tasks, improve workflow, and increase productivity. The tools included in our ",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s72-w640-h360-c/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg",
       "mediaUrl": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "body": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Inside Havana shipyard targeted by US strikes",
-      "body": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
-      "mediaUrl": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-      "body": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "body": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC World",
-      "category": "News",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "body": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "body": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "My family received death threats - Calvert-Lewin",
-      "body": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Littler to face Humphries in huge semi-final clash",
-      "body": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Leeds beat struggling Everton to jump into top four",
-      "body": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "source": "BBC Sport",
-      "category": "Sports",
-      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-      "body": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
-      "mediaUrl": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
